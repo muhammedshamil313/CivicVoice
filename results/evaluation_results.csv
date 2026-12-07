@@ -1,0 +1,421 @@
+scenario_id,complaint_text,department,priority,language_type,normalized_text,predicted_department
+c001,No water has come through our taps for four days and the whole building is struggling,water,High,English,no water has come through our taps for four days and the whole building is struggling,water
+c002,Brown muddy water is coming from the tap and several children have fallen sick,water,High,English,brown muddy water is coming from the tap and several children have fallen sick,water
+c003,A main pipe has burst at the junction and water is flooding the street,water,High,English,a main pipe has burst at the junction and water is flooding the street,water
+c004,Water supply to the hospital ward has been disrupted since morning,water,High,English,water supply to the hospital ward has been disrupted since morning,water
+c005,The overhead tank in our colony is overflowing and wasting thousands of litres,water,Medium,English,the overhead tank in our colony is overflowing and wasting thousands of litres,water
+c006,Water pressure in our lane is very low during the mornings,water,Medium,English,water pressure in our lane is very low during the mornings,water
+c007,The water tanker has not been delivered to our locality this week,water,Medium,English,the water tanker has not been delivered to our locality this week,water
+c008,Taps run dry every evening and supply returns only after midnight,water,Medium,English,taps run dry every evening and supply returns only after midnight,electricity
+c009,A pipe near the bus stop is leaking slowly and forming a puddle,water,Medium,English,a pipe near the bus stop is leaking slowly and forming a puddle,water
+c010,The tap water has a strong chlorine smell since last week,water,Medium,English,the tap water has a strong chlorine smell since last week,water
+c011,My water bill includes charges for a month when we were out of town,water,Low,English,my water bill includes charges for a month when we were out of town,water
+c012,I want to change the name on my water connection,water,Low,English,i want to change the name on my water connection,water
+c013,The meter reader has missed our house twice this quarter,water,Low,English,the meter reader has missed our house twice this quarter,water
+c014,The tap at the public park is rusted and needs replacement,water,Low,English,the tap at the public park is rusted and needs replacement,sanitation
+c015,Please let me know how to apply for a new water connection,water,Low,English,please let me know how to apply for a new water connection,water
+c016,"Randu divasamayi ente veettil oru thulli vellam polum varunnilla, prayamaaya amma valanja kashtappedunnu",water,High,Malayalam-English,"randu divasamayi ente veettil oru thulli vellam polum varunnilla, prayamaaya amma valanja kashtappedunnu",electricity
+c017,Pipe pottiyathu kaaranam school inte munnile road muzhuvan vellam kettikkidakkunnu,water,High,Malayalam-English,pipe pottiyathu kaaranam school inte munnile road muzhuvan vellam kettikkidakkunnu,sanitation
+c018,"Tap thurannaal chuvappu niramulla vellam varunnu, kuttikalkku vayaruvedana aayi",water,High,Malayalam-English,"tap thurannaal chuvappu niramulla vellam varunnu, kuttikalkku vayaruvedana aayi",water
+c019,Anganwadi yile kuttikalkku kudikkaan vellam illa,water,High,Malayalam-English,anganwadi yile kuttikalkku kudikkaan vellam illa,water
+c020,"Colony yile water tank clean cheyyendathundu, vellathinu doorgandham undu",water,Medium,Malayalam-English,"colony yile water tank clean cheyyendathundu, vellathinu doorgandham undu",water
+c021,"Mukalile nilayil vellam keraathe irikkunnu, motor idaanaayittum",water,Medium,Malayalam-English,"mukalile nilayil vellam keraathe irikkunnu, motor idaanaayittum",water
+c022,Colony il vellam varunna samayam maari maari irikkunnu,water,Medium,Malayalam-English,colony il vellam varunna samayam maari maari irikkunnu,water
+c023,Theruvile public tap il ninnu thulli thulliyayi vellam veezhunnu,water,Medium,Malayalam-English,theruvile public tap il ninnu thulli thulliyayi vellam veezhunnu,water
+c024,"Vellathinu uppu rasam, kudikkaan pattunnilla",water,Medium,Malayalam-English,"vellathinu uppu rasam, kudikkaan pattunnilla",water
+c025,"Pipe il ninnu mannu kalarnna vellam varunnu, filter cheyyendi varunnu",water,Medium,Malayalam-English,"pipe il ninnu mannu kalarnna vellam varunnu, filter cheyyendi varunnu",water
+c026,Water bill il meter reading thettaayi rekhappeduthiyirikkunnu,water,Low,Malayalam-English,water bill il meter reading thettaayi rekhappeduthiyirikkunnu,water
+c027,Water bill adaykkaan last date neettaan apeksha,water,Low,Malayalam-English,water bill adaykkaan last date neettaan apeksha,electricity
+c028,"Water meter kedayirikkunnu, pakaram puthiyathu venam",water,Low,Malayalam-English,"water meter kedayirikkunnu, pakaram puthiyathu venam",water
+c029,Road arikile public tap inte handle odinju,water,Low,Malayalam-English,road arikile public tap inte handle odinju,roads
+c030,Water bill SMS ayi kittaan register cheyyanam,water,Low,Malayalam-English,water bill sms ayi kittaan register cheyyanam,water
+c031,"Teen din se hamare ghar mein ek boond paani nahi aayi, budhe parents ko bahut dikkat hai",water,High,Hindi-English,"teen din se hamare ghar mein ek boond paani nahi aayi, budhe parents ko bahut dikkat hai",electricity
+c032,"Nal ke paani mein keede dikh rahe hain, poore mohalle mein bimari ka darr hai",water,High,Hindi-English,"nal ke paani mein keede dikh rahe hain, poore mohalle mein bimari ka darr hai",sanitation
+c033,Bazaar ke beech ki badi pipeline mein leak hai aur dukaanon mein paani ghus gaya,water,High,Hindi-English,bazaar ke beech ki badi pipeline mein leak hai aur dukaanon mein paani ghus gaya,water
+c034,"Old age home mein do din se paani nahi, bujurg bahut pareshaan hain",water,High,Hindi-English,"old age home mein do din se paani nahi, bujurg bahut pareshaan hain",water
+c035,"Paani ka timing roz badalta rehta hai, kabhi subah kabhi shaam",water,Medium,Hindi-English,"paani ka timing roz badalta rehta hai, kabhi subah kabhi shaam",water
+c036,Motor chalane par bhi tanki nahi bharti,water,Medium,Hindi-English,motor chalane par bhi tanki nahi bharti,electricity
+c037,"Tanki ki safai ke liye koi nahi aaya, andar keechad jama hai",water,Medium,Hindi-English,"tanki ki safai ke liye koi nahi aaya, andar keechad jama hai",sanitation
+c038,Pipe ke joint se paani ka rishaav ho raha hai,water,Medium,Hindi-English,pipe ke joint se paani ka rishaav ho raha hai,water
+c039,Subah paani ka rang halka peela aata hai,water,Medium,Hindi-English,subah paani ka rang halka peela aata hai,water
+c040,"Bill ka PDF download nahi ho raha, copy chahiye",water,Low,Hindi-English,"bill ka pdf download nahi ho raha, copy chahiye",electricity
+c041,Property sale ke baad connection mere naam par transfer karwana hai,water,Low,Hindi-English,property sale ke baad connection mere naam par transfer karwana hai,electricity
+c042,Water tanker ki booking ka number kya hai,water,Low,Hindi-English,water tanker ki booking ka number kya hai,water
+c043,"Water meter ki seal tooti hui hai, check kar lijiye",water,Low,Hindi-English,"water meter ki seal tooti hui hai, check kar lijiye",water
+c044,"Bill mein late fee galat judi hai, hatwani hai",water,Low,Hindi-English,"bill mein late fee galat judi hai, hatwani hai",electricity
+c045,Gali mein paani ka meter lagwane ki application ka status batayein,water,Low,Hindi-English,gali mein paani ka meter lagwane ki application ka status batayein,electricity
+c046,A live wire is hanging low near the school gate after last night's storm,electricity,High,English,a live wire is hanging low near the school gate after last night's storm,sanitation
+c047,The transformer in our lane is sparking and making loud noises,electricity,High,English,the transformer in our lane is sparking and making loud noises,water
+c048,There has been no power in our area for more than 24 hours,electricity,High,English,there has been no power in our area for more than 24 hours,sanitation
+c049,The electric pole near the market is leaning dangerously and may fall,electricity,High,English,the electric pole near the market is leaning dangerously and may fall,electricity
+c050,Power goes off at least six times a day and our appliances are getting damaged,electricity,Medium,English,power goes off at least six times a day and our appliances are getting damaged,electricity
+c051,The street light outside our house has been out for a week,electricity,Medium,English,the street light outside our house has been out for a week,electricity
+c052,Voltage is very low in the evenings and the fans barely run,electricity,Medium,English,voltage is very low in the evenings and the fans barely run,electricity
+c053,The staircase lights in our apartment have not worked for days,electricity,Medium,English,the staircase lights in our apartment have not worked for days,electricity
+c054,The meter box on our road is open and the wires are exposed,electricity,Medium,English,the meter box on our road is open and the wires are exposed,electricity
+c055,Lights flicker repeatedly during the night,electricity,Medium,English,lights flicker repeatedly during the night,electricity
+c056,"My electricity bill is higher than usual, please check the meter reading",electricity,Low,English,"my electricity bill is higher than usual, please check the meter reading",electricity
+c057,I need to apply for a name transfer on my electricity connection,electricity,Low,English,i need to apply for a name transfer on my electricity connection,electricity
+c058,Please provide an option to pay the electricity bill online without extra charges,electricity,Low,English,please provide an option to pay the electricity bill online without extra charges,electricity
+c059,I would like to upgrade from a single phase to a three phase connection,electricity,Low,English,i would like to upgrade from a single phase to a three phase connection,water
+c060,The bill reached me late and I missed the due date,electricity,Low,English,the bill reached me late and i missed the due date,water
+c061,"Kaattil oru marakkomba veenu electric line pottiyirikkunnu, aduthu kuttikal kalikkunna idamaanu",electricity,High,Malayalam-English,"kaattil oru marakkomba veenu electric line pottiyirikkunnu, aduthu kuttikal kalikkunna idamaanu",roads
+c062,Distribution box il ninnu pogayum kathunna manavum varunnu,electricity,High,Malayalam-English,distribution box il ninnu pogayum kathunna manavum varunnu,sanitation
+c063,Moonnu divasamayi ee prathesham muzhuvan current illa,electricity,High,Malayalam-English,moonnu divasamayi ee prathesham muzhuvan current illa,electricity
+c064,"Kambi yil thottappol shock adikkunnu, post inte aduthu nilkkaan pattunnilla",electricity,High,Malayalam-English,"kambi yil thottappol shock adikkunnu, post inte aduthu nilkkaan pattunnilla",electricity
+c065,Raathri pathu manikku shesham ellaa divasavum current pokunnu,electricity,Medium,Malayalam-English,raathri pathu manikku shesham ellaa divasavum current pokunnu,electricity
+c066,"Bus stop ile light randu aazhchayayi kedaanu, raathri bhayam aanu",electricity,Medium,Malayalam-English,"bus stop ile light randu aazhchayayi kedaanu, raathri bhayam aanu",roads
+c067,Voltage kuravu kaaranam water pump work cheyyunnilla,electricity,Medium,Malayalam-English,voltage kuravu kaaranam water pump work cheyyunnilla,water
+c068,"Flat ile lift pravarthikkunnilla, current undengilum",electricity,Medium,Malayalam-English,"flat ile lift pravarthikkunnilla, current undengilum",electricity
+c069,"Light inte switch il ninnu cheriya shock adikkunnu, wiring onnu check cheyyanam",electricity,Medium,Malayalam-English,"light inte switch il ninnu cheriya shock adikkunnu, wiring onnu check cheyyanam",electricity
+c070,"AC ittaal MCB veezhunnu, load prashnamaano ennu ariyilla",electricity,Medium,Malayalam-English,"ac ittaal mcb veezhunnu, load prashnamaano ennu ariyilla",water
+c071,"Ee maasathe electricity bill thettaayi varunnu, meter verify cheyyanam",electricity,Low,Malayalam-English,"ee maasathe electricity bill thettaayi varunnu, meter verify cheyyanam",electricity
+c072,Connection inte owner maattaan ethokke document venam,electricity,Low,Malayalam-English,connection inte owner maattaan ethokke document venam,water
+c073,Bill UPI ayi adaykkaan sauharyam undo,electricity,Low,Malayalam-English,bill upi ayi adaykkaan sauharyam undo,water
+c074,Domestic connection commercial aakki maattanam,electricity,Low,Malayalam-English,domestic connection commercial aakki maattanam,electricity
+c075,Bill inte copy mail il kittunnilla,electricity,Low,Malayalam-English,bill inte copy mail il kittunnilla,water
+c076,"Gali mein ek chhota bacha bijli ke khule taar ko chhune se bach gaya, taar jald thik karwayein",electricity,High,Hindi-English,"gali mein ek chhota bacha bijli ke khule taar ko chhune se bach gaya, taar jald thik karwayein",sanitation
+c077,Mere ghar ke board se dhuaan aur jalne ki smell aa rahi hai,electricity,High,Hindi-English,mere ghar ke board se dhuaan aur jalne ki smell aa rahi hai,sanitation
+c078,Teen din se poore mohalle mein light nahi hai,electricity,High,Hindi-English,teen din se poore mohalle mein light nahi hai,water
+c079,"Khambe ko chhune par current lagta hai, khaaskar baarish mein",electricity,High,Hindi-English,"khambe ko chhune par current lagta hai, khaaskar baarish mein",electricity
+c080,Roz raat das baje ke baad light chali jaati hai,electricity,Medium,Hindi-English,roz raat das baje ke baad light chali jaati hai,electricity
+c081,Mandir ke paas wali street light do hafte se bandh hai,electricity,Medium,Hindi-English,mandir ke paas wali street light do hafte se bandh hai,electricity
+c082,Voltage kam hone se paani ki motor nahi chal rahi,electricity,Medium,Hindi-English,voltage kam hone se paani ki motor nahi chal rahi,water
+c083,Society ki parking ki light kharab padi hai,electricity,Medium,Hindi-English,society ki parking ki light kharab padi hai,electricity
+c084,"Switch se halka jhatka lagta hai, wiring ki jaanch chahiye",electricity,Medium,Hindi-English,"switch se halka jhatka lagta hai, wiring ki jaanch chahiye",electricity
+c085,Raat ko meter ki light blink karti hai aur reading ruk gayi lagti hai,electricity,Medium,Hindi-English,raat ko meter ki light blink karti hai aur reading ruk gayi lagti hai,electricity
+c086,Bill mein pichhle mahine ka arrears galat dikha raha hai,electricity,Low,Hindi-English,bill mein pichhle mahine ka arrears galat dikha raha hai,water
+c087,Ghar bechne ke baad connection naye maalik ke naam karwana hai,electricity,Low,Hindi-English,ghar bechne ke baad connection naye maalik ke naam karwana hai,water
+c088,Security deposit wapas lene ki process batayein,electricity,Low,Hindi-English,security deposit wapas lene ki process batayein,water
+c089,"Bill par tareekh galat chhapi hai, sudhaar chahiye",electricity,Low,Hindi-English,"bill par tareekh galat chhapi hai, sudhaar chahiye",electricity
+c090,Electricity connection ke liye online application ka status jaanna hai,electricity,Low,Hindi-English,electricity connection ke liye online application ka status jaanna hai,electricity
+c091,Sewage is overflowing onto the road in front of the primary school,sanitation,High,English,sewage is overflowing onto the road in front of the primary school,roads
+c092,Garbage has not been collected for ten days and rats are everywhere,sanitation,High,English,garbage has not been collected for ten days and rats are everywhere,sanitation
+c093,A dead animal is lying on the road and causing a terrible smell,sanitation,High,English,a dead animal is lying on the road and causing a terrible smell,roads
+c094,An open manhole near the bus stand has no cover and someone could fall in,sanitation,High,English,an open manhole near the bus stand has no cover and someone could fall in,roads
+c095,The garbage truck skips our street on alternate days,sanitation,Medium,English,the garbage truck skips our street on alternate days,sanitation
+c096,The public toilet near the station is dirty and has no water,sanitation,Medium,English,the public toilet near the station is dirty and has no water,water
+c097,The drain in our lane is clogged with plastic waste,sanitation,Medium,English,the drain in our lane is clogged with plastic waste,sanitation
+c098,The dustbin at the market corner is always overflowing,sanitation,Medium,English,the dustbin at the market corner is always overflowing,sanitation
+c099,Mosquitoes are breeding in stagnant water near the vacant plot,sanitation,Medium,English,mosquitoes are breeding in stagnant water near the vacant plot,sanitation
+c100,Garbage burning near our apartment is causing smoke,sanitation,Medium,English,garbage burning near our apartment is causing smoke,sanitation
+c101,Please paint the dustbins in the park,sanitation,Low,English,please paint the dustbins in the park,sanitation
+c102,Request for additional dustbins along the footpath,sanitation,Low,English,request for additional dustbins along the footpath,roads
+c103,We need a notice board about waste segregation timings,sanitation,Low,English,we need a notice board about waste segregation timings,roads
+c104,Street sweepers do not come early in the morning,sanitation,Low,English,street sweepers do not come early in the morning,sanitation
+c105,Request to clean the benches in the park,sanitation,Low,English,request to clean the benches in the park,roads
+c106,Septic tank pottiyathu kaaranam theruvil malinajalam ozhukunnu,sanitation,High,Malayalam-English,septic tank pottiyathu kaaranam theruvil malinajalam ozhukunnu,water
+c107,"Chavar edukkathirunnu eli yum patti yum valarunnu, roga bheeshani undu",sanitation,High,Malayalam-English,"chavar edukkathirunnu eli yum patti yum valarunnu, roga bheeshani undu",sanitation
+c108,"Manhole inte moodi illa, school kuttikal vazhukki veezhaan saadhyatha undu",sanitation,High,Malayalam-English,"manhole inte moodi illa, school kuttikal vazhukki veezhaan saadhyatha undu",roads
+c109,Chathu kidakkunna janthu theruvil doorgandham undaakkunnu,sanitation,High,Malayalam-English,chathu kidakkunna janthu theruvil doorgandham undaakkunnu,roads
+c110,Chavar vandi randu divasathil oru pravashyam maathrame varunnullu,sanitation,Medium,Malayalam-English,chavar vandi randu divasathil oru pravashyam maathrame varunnullu,sanitation
+c111,Public toilet il vellam illathe vrithiketta avastha,sanitation,Medium,Malayalam-English,public toilet il vellam illathe vrithiketta avastha,sanitation
+c112,Odayil plastic kudungi vellam ketti ninnu,sanitation,Medium,Malayalam-English,odayil plastic kudungi vellam ketti ninnu,water
+c113,Chantha yude moolayile chavar kutta nirangu valinjozhukunnu,sanitation,Medium,Malayalam-English,chantha yude moolayile chavar kutta nirangu valinjozhukunnu,sanitation
+c114,Ozhinja sthalathu kettikkidakkunna vellathil kothuku valarunnu,sanitation,Medium,Malayalam-English,ozhinja sthalathu kettikkidakkunna vellathil kothuku valarunnu,water
+c115,Veettinte aduthu chavar kathikkunnathu kondu pogayaanu,sanitation,Medium,Malayalam-English,veettinte aduthu chavar kathikkunnathu kondu pogayaanu,electricity
+c116,Chavar vandiyude samayam ariyaan helpline number venam,sanitation,Low,Malayalam-English,chavar vandiyude samayam ariyaan helpline number venam,sanitation
+c117,Veettil compost bin vaangaan subsidy undo ennu ariyanam,sanitation,Low,Malayalam-English,veettil compost bin vaangaan subsidy undo ennu ariyanam,sanitation
+c118,Theru vrithiyaakkunnavarude samayam board il ezhuthi vekkanam,sanitation,Low,Malayalam-English,theru vrithiyaakkunnavarude samayam board il ezhuthi vekkanam,roads
+c119,Park ile chavar kootta yil number ezhuthanam,sanitation,Low,Malayalam-English,park ile chavar kootta yil number ezhuthanam,sanitation
+c120,Cheriya chavar kooda ellaa veettilum vitharanam cheyyunna paddhathi eppozha,sanitation,Low,Malayalam-English,cheriya chavar kooda ellaa veettilum vitharanam cheyyunna paddhathi eppozha,sanitation
+c121,Naale ka gandha paani seedha ek ghar ke andar ghus gaya hai,sanitation,High,Hindi-English,naale ka gandha paani seedha ek ghar ke andar ghus gaya hai,water
+c122,"Kachra uthane wali gaadi do hafte se nahi aayi, machhar aur makhi bahut ho gaye hain",sanitation,High,Hindi-English,"kachra uthane wali gaadi do hafte se nahi aayi, machhar aur makhi bahut ho gaye hain",sanitation
+c123,"Khule sewer ka dhakkan gayab hai, bacche gir sakte hain",sanitation,High,Hindi-English,"khule sewer ka dhakkan gayab hai, bacche gir sakte hain",sanitation
+c124,Maidaan mein marre hue kutte ki badbu poore ilaake mein faili hai,sanitation,High,Hindi-English,maidaan mein marre hue kutte ki badbu poore ilaake mein faili hai,water
+c125,Kachre ki gaadi hamari gali ko chhod deti hai,sanitation,Medium,Hindi-English,kachre ki gaadi hamari gali ko chhod deti hai,sanitation
+c126,Station ke paas public shauchalay mein paani nahi hai,sanitation,Medium,Hindi-English,station ke paas public shauchalay mein paani nahi hai,water
+c127,Naali mein plastic ki thaili fansne se paani ruk gaya,sanitation,Medium,Hindi-English,naali mein plastic ki thaili fansne se paani ruk gaya,sanitation
+c128,Sabzi mandi ke kone mein dustbin hamesha bhara rehta hai,sanitation,Medium,Hindi-English,sabzi mandi ke kone mein dustbin hamesha bhara rehta hai,sanitation
+c129,Khaali plot mein paani jama hone se machhar paida ho rahe hain,sanitation,Medium,Hindi-English,khaali plot mein paani jama hone se machhar paida ho rahe hain,water
+c130,"Padosi khule mein kachra jalate hain, dhuaan ghar tak aata hai",sanitation,Medium,Hindi-English,"padosi khule mein kachra jalate hain, dhuaan ghar tak aata hai",water
+c131,Sarvajanik dustbin par number likhwana hai,sanitation,Low,Hindi-English,sarvajanik dustbin par number likhwana hai,sanitation
+c132,Safai ka schedule park ke gate par chaspa karwana hai,sanitation,Low,Hindi-English,safai ka schedule park ke gate par chaspa karwana hai,electricity
+c133,Colony mein composting yojana ki jaankari chahiye,sanitation,Low,Hindi-English,colony mein composting yojana ki jaankari chahiye,water
+c134,Safai karamchaari ki shikayat darz karne ka number kya hai,sanitation,Low,Hindi-English,safai karamchaari ki shikayat darz karne ka number kya hai,sanitation
+c135,Plastic ban ke poster lagwane ki request hai,sanitation,Low,Hindi-English,plastic ban ke poster lagwane ki request hai,sanitation
+c136,A large pothole near the school gate caused a bike accident this morning,roads,High,English,a large pothole near the school gate caused a bike accident this morning,roads
+c137,A manhole cover is missing in the middle of the main road,roads,High,English,a manhole cover is missing in the middle of the main road,roads
+c138,A tree has fallen across the highway and blocked traffic,roads,High,English,a tree has fallen across the highway and blocked traffic,roads
+c139,The flyover railing is broken and could cause a fatal fall,roads,High,English,the flyover railing is broken and could cause a fatal fall,sanitation
+c140,The road near the bus stand is full of small potholes,roads,Medium,English,the road near the bus stand is full of small potholes,roads
+c141,Footpath tiles in front of the market are broken,roads,Medium,English,footpath tiles in front of the market are broken,roads
+c142,The speed breaker is too high and damages vehicles,roads,Medium,English,the speed breaker is too high and damages vehicles,roads
+c143,The traffic signal at the junction has not worked since Monday,roads,Medium,English,the traffic signal at the junction has not worked since monday,roads
+c144,Road markings have faded near the zebra crossing,roads,Medium,English,road markings have faded near the zebra crossing,roads
+c145,Construction debris has been left on the roadside for weeks,roads,Medium,English,construction debris has been left on the roadside for weeks,roads
+c146,Request to repaint the road divider,roads,Low,English,request to repaint the road divider,roads
+c147,Please install a direction board at the junction,roads,Low,English,please install a direction board at the junction,roads
+c148,The name board of our road is missing,roads,Low,English,the name board of our road is missing,roads
+c149,Request for a bus shelter at our stop,roads,Low,English,request for a bus shelter at our stop,roads
+c150,Please trim the bushes along the roadside,roads,Low,English,please trim the bushes along the roadside,roads
+c151,"School inu munnil valiya kuzhi, innu raavile randu kuttikal veenu",roads,High,Malayalam-English,"school inu munnil valiya kuzhi, innu raavile randu kuttikal veenu",sanitation
+c152,"Road inte nadu manhole inte moodi illa, vahanangal apakadathil",roads,High,Malayalam-English,"road inte nadu manhole inte moodi illa, vahanangal apakadathil",roads
+c153,"Paalathinte kaiyyaa pottiyirikkunnu, aarenkilum veezhaan saadhyatha undu",roads,High,Malayalam-English,"paalathinte kaiyyaa pottiyirikkunnu, aarenkilum veezhaan saadhyatha undu",sanitation
+c154,"Mazha kaaranam road il vishaalamaaya kuzhi rooppappettu, bike veenu",roads,High,Malayalam-English,"mazha kaaranam road il vishaalamaaya kuzhi rooppappettu, bike veenu",roads
+c155,Ambalathinte vazhiyile road pottippolinju kidakkunnu,roads,Medium,Malayalam-English,ambalathinte vazhiyile road pottippolinju kidakkunnu,sanitation
+c156,Theruvile footpath il kachavadakkaar sthalam pidichirikkunnu,roads,Medium,Malayalam-English,theruvile footpath il kachavadakkaar sthalam pidichirikkunnu,sanitation
+c157,"Raathri road il velicham illa, nadannu pokaan buddhimuttu",roads,Medium,Malayalam-English,"raathri road il velicham illa, nadannu pokaan buddhimuttu",roads
+c158,"Signal light inte samayam thettaanu, nithyavum block aanu",roads,Medium,Malayalam-English,"signal light inte samayam thettaanu, nithyavum block aanu",electricity
+c159,Mazha kazhinjaal road il vellam kettikkidakkunnu,roads,Medium,Malayalam-English,mazha kazhinjaal road il vellam kettikkidakkunnu,sanitation
+c160,"Road work paathi vachu nirthi, kuzhi moodaathe kidakkunnu",roads,Medium,Malayalam-English,"road work paathi vachu nirthi, kuzhi moodaathe kidakkunnu",sanitation
+c161,Footpath il bench vekkanam,roads,Low,Malayalam-English,footpath il bench vekkanam,roads
+c162,Cycle track inu paint adikkanam,roads,Low,Malayalam-English,cycle track inu paint adikkanam,roads
+c163,Road inte peru board maattanam,roads,Low,Malayalam-English,road inte peru board maattanam,roads
+c164,Bus shelter il light venam,roads,Low,Malayalam-English,bus shelter il light venam,roads
+c165,"Road arikile boards vrithiyaakkanam, nokkaan pattunnilla",roads,Low,Malayalam-English,"road arikile boards vrithiyaakkanam, nokkaan pattunnilla",roads
+c166,"Teen raaste par sadak dhans gayi hai, gaadiyaan fans rahi hain",roads,High,Hindi-English,"teen raaste par sadak dhans gayi hai, gaadiyaan fans rahi hain",roads
+c167,Chauraahe par manhole ka dhakkan nahi hai aur raat ko dikhta nahi,roads,High,Hindi-English,chauraahe par manhole ka dhakkan nahi hai aur raat ko dikhta nahi,roads
+c168,"Pul ki railing tooti hui hai, kabhi bhi haadsa ho sakta hai",roads,High,Hindi-English,"pul ki railing tooti hui hai, kabhi bhi haadsa ho sakta hai",roads
+c169,"Gadde mein girne se ek bujurg ka pair toot gaya, jaldi marammat chahiye",roads,High,Hindi-English,"gadde mein girne se ek bujurg ka pair toot gaya, jaldi marammat chahiye",sanitation
+c170,Mandir ke raste ki sadak ukhad gayi hai,roads,Medium,Hindi-English,mandir ke raste ki sadak ukhad gayi hai,roads
+c171,Pul ke paas patri par dukaan wale kabza kar lete hain,roads,Medium,Hindi-English,pul ke paas patri par dukaan wale kabza kar lete hain,water
+c172,"Raat ko sadak par roshni nahi, akele chalna mushkil hai",roads,Medium,Hindi-English,"raat ko sadak par roshni nahi, akele chalna mushkil hai",roads
+c173,"Traffic signal ka timing galat hai, rozana jam lagta hai",roads,Medium,Hindi-English,"traffic signal ka timing galat hai, rozana jam lagta hai",roads
+c174,Baarish ke baad sadak par keechad aur paani jama rehta hai,roads,Medium,Hindi-English,baarish ke baad sadak par keechad aur paani jama rehta hai,roads
+c175,"Sadak ki line ghis gayi hai, lane samajh nahi aati",roads,Medium,Hindi-English,"sadak ki line ghis gayi hai, lane samajh nahi aati",roads
+c176,Sadak par signboard ki spelling galat likhi hai,roads,Low,Hindi-English,sadak par signboard ki spelling galat likhi hai,roads
+c177,Bus shelter mein pankha lagwane ki request hai,roads,Low,Hindi-English,bus shelter mein pankha lagwane ki request hai,roads
+c178,Gaadi parking ke liye designated jagah ki maang hai,roads,Low,Hindi-English,gaadi parking ke liye designated jagah ki maang hai,electricity
+c179,Sadak kinare paudhe lagwane ki request hai,roads,Low,Hindi-English,sadak kinare paudhe lagwane ki request hai,roads
+c180,Zebra crossing ka rang chatak karwana hai,roads,Low,Hindi-English,zebra crossing ka rang chatak karwana hai,roads
+c181,ನಮ್ಮ ಪ್ರದೇಶದಲ್ಲಿ ನಾಲ್ಕು ದಿನಗಳಿಂದ ನೀರು ಬರುತ್ತಿಲ್ಲ,water,High,Kannada,ನಮ್ಮ ಪ್ರದೇಶದಲ್ಲಿ ನಾಲ್ಕು ದಿನಗಳಿಂದ ನೀರು ಬರುತ್ತಿಲ್ಲ,electricity
+c182,ಕೊಳವೆ ನೀರು ಕಲುಷಿತವಾಗಿದೆ ಮತ್ತು ಮಕ್ಕಳು ಅನಾರೋಗ್ಯಕ್ಕೆ ಒಳಗಾಗಿದ್ದಾರೆ,water,High,Kannada,ಕೊಳವೆ ನೀರು ಕಲುಷಿತವಾಗಿದೆ ಮತ್ತು ಮಕ್ಕಳು ಅನಾರೋಗ್ಯಕ್ಕೆ ಒಳಗಾಗಿದ್ದಾರೆ,water
+c183,ಮುಖ್ಯ ನೀರಿನ ಪೈಪ್ ಒಡೆದು ರಸ್ತೆಯಲ್ಲಿ ನೀರು ಹರಿಯುತ್ತಿದೆ,water,High,Kannada,ಮುಖ್ಯ ನೀರಿನ ಪೈಪ್ ಒಡೆದು ರಸ್ತೆಯಲ್ಲಿ ನೀರು ಹರಿಯುತ್ತಿದೆ,water
+c184,ಆಸ್ಪತ್ರೆಯ ವಾರ್ಡ್‌ಗೆ ನೀರು ಸರಬರಾಜು ನಿಂತಿದೆ,water,High,Kannada,ಆಸ್ಪತ್ರೆಯ ವಾರ್ಡ್‌ಗೆ ನೀರು ಸರಬರಾಜು ನಿಂತಿದೆ,water
+c185,ನಮ್ಮ ಬಡಾವಣೆಯ ನೀರಿನ ಟ್ಯಾಂಕ್‌ನಿಂದ ನೀರು ರಸ್ತೆಗೆ ಹರಿಯುತ್ತಿದೆ,water,High,Kannada,ನಮ್ಮ ಬಡಾವಣೆಯ ನೀರಿನ ಟ್ಯಾಂಕ್‌ನಿಂದ ನೀರು ರಸ್ತೆಗೆ ಹರಿಯುತ್ತಿದೆ,water
+c186,ನಮ್ಮ ಬೀದಿಯಲ್ಲಿ ಬೆಳಿಗ್ಗೆ ನೀರಿನ ಒತ್ತಡ ಕಡಿಮೆಯಾಗಿದೆ,water,Medium,Kannada,ನಮ್ಮ ಬೀದಿಯಲ್ಲಿ ಬೆಳಿಗ್ಗೆ ನೀರಿನ ಒತ್ತಡ ಕಡಿಮೆಯಾಗಿದೆ,water
+c187,ಈ ವಾರ ನಮ್ಮ ಪ್ರದೇಶಕ್ಕೆ ನೀರಿನ ಟ್ಯಾಂಕರ್ ಬಂದಿಲ್ಲ,water,Medium,Kannada,ಈ ವಾರ ನಮ್ಮ ಪ್ರದೇಶಕ್ಕೆ ನೀರಿನ ಟ್ಯಾಂಕರ್ ಬಂದಿಲ್ಲ,water
+c188,ಪ್ರತಿದಿನ ಸಂಜೆ ನೀರಿನ ಪೂರೈಕೆ ನಿಲ್ಲುತ್ತದೆ,water,Medium,Kannada,ಪ್ರತಿದಿನ ಸಂಜೆ ನೀರಿನ ಪೂರೈಕೆ ನಿಲ್ಲುತ್ತದೆ,water
+c189,ಬಸ್ ನಿಲ್ದಾಣದ ಬಳಿ ನೀರಿನ ಪೈಪ್ ಸೋರಿಕೆಯಾಗುತ್ತಿದೆ,water,Medium,Kannada,ಬಸ್ ನಿಲ್ದಾಣದ ಬಳಿ ನೀರಿನ ಪೈಪ್ ಸೋರಿಕೆಯಾಗುತ್ತಿದೆ,water
+c190,ಕುಡಿಯುವ ನೀರಿನಲ್ಲಿ ಕೆಟ್ಟ ವಾಸನೆ ಬರುತ್ತಿದೆ,water,Medium,Kannada,ಕುಡಿಯುವ ನೀರಿನಲ್ಲಿ ಕೆಟ್ಟ ವಾಸನೆ ಬರುತ್ತಿದೆ,water
+c191,ನೀರಿನ ಬಿಲ್‌ನಲ್ಲಿ ತಪ್ಪಾದ ಮೊತ್ತ ನಮೂದಾಗಿದೆ,water,Low,Kannada,ನೀರಿನ ಬಿಲ್‌ನಲ್ಲಿ ತಪ್ಪಾದ ಮೊತ್ತ ನಮೂದಾಗಿದೆ,water
+c192,ನೀರಿನ ಸಂಪರ್ಕದ ಹೆಸರನ್ನು ಬದಲಾಯಿಸಬೇಕು,water,Low,Kannada,ನೀರಿನ ಸಂಪರ್ಕದ ಹೆಸರನ್ನು ಬದಲಾಯಿಸಬೇಕು,water
+c193,ಹೊಸ ನೀರಿನ ಸಂಪರ್ಕಕ್ಕೆ ಅರ್ಜಿ ಸಲ್ಲಿಸುವ ವಿಧಾನ ತಿಳಿಸಿ,water,Low,Kannada,ಹೊಸ ನೀರಿನ ಸಂಪರ್ಕಕ್ಕೆ ಅರ್ಜಿ ಸಲ್ಲಿಸುವ ವಿಧಾನ ತಿಳಿಸಿ,water
+c194,ನೀರಿನ ಮೀಟರ್ ಕೆಲಸ ಮಾಡುತ್ತಿಲ್ಲ,water,Low,Kannada,ನೀರಿನ ಮೀಟರ್ ಕೆಲಸ ಮಾಡುತ್ತಿಲ್ಲ,water
+c195,ನೀರಿನ ಬಿಲ್ ಪಾವತಿಸಲು ಕೊನೆಯ ದಿನಾಂಕ ವಿಸ್ತರಿಸಿ,water,Low,Kannada,ನೀರಿನ ಬಿಲ್ ಪಾವತಿಸಲು ಕೊನೆಯ ದಿನಾಂಕ ವಿಸ್ತರಿಸಿ,water
+c196,ನಮ್ಮ ಪ್ರದೇಶದಲ್ಲಿ ಮೂರು ದಿನಗಳಿಂದ ವಿದ್ಯುತ್ ಇಲ್ಲ,electricity,High,Kannada,ನಮ್ಮ ಪ್ರದೇಶದಲ್ಲಿ ಮೂರು ದಿನಗಳಿಂದ ವಿದ್ಯುತ್ ಇಲ್ಲ,electricity
+c197,ಟ್ರಾನ್ಸ್‌ಫಾರ್ಮರ್‌ನಿಂದ ಕಿಡಿಗಳು ಬರುತ್ತಿವೆ,electricity,High,Kannada,ಟ್ರಾನ್ಸ್‌ಫಾರ್ಮರ್‌ನಿಂದ ಕಿಡಿಗಳು ಬರುತ್ತಿವೆ,electricity
+c198,ಶಾಲೆಯ ಗೇಟ್ ಬಳಿ ವಿದ್ಯುತ್ ತಂತಿ ಕೆಳಗೆ ನೇತಾಡುತ್ತಿದೆ,electricity,High,Kannada,ಶಾಲೆಯ ಗೇಟ್ ಬಳಿ ವಿದ್ಯುತ್ ತಂತಿ ಕೆಳಗೆ ನೇತಾಡುತ್ತಿದೆ,electricity
+c199,ವಿದ್ಯುತ್ ಕಂಬವು ವಾಲಿದ್ದು ಬೀಳುವ ಅಪಾಯವಿದೆ,electricity,High,Kannada,ವಿದ್ಯುತ್ ಕಂಬವು ವಾಲಿದ್ದು ಬೀಳುವ ಅಪಾಯವಿದೆ,electricity
+c200,ವಿದ್ಯುತ್ ಬೋರ್ಡ್‌ನಿಂದ ಹೊಗೆ ಬರುತ್ತಿದೆ,electricity,High,Kannada,ವಿದ್ಯುತ್ ಬೋರ್ಡ್‌ನಿಂದ ಹೊಗೆ ಬರುತ್ತಿದೆ,electricity
+c201,ನಮ್ಮ ಬೀದಿಯ ದೀಪ ಒಂದು ವಾರದಿಂದ ಕೆಲಸ ಮಾಡುತ್ತಿಲ್ಲ,electricity,Medium,Kannada,ನಮ್ಮ ಬೀದಿಯ ದೀಪ ಒಂದು ವಾರದಿಂದ ಕೆಲಸ ಮಾಡುತ್ತಿಲ್ಲ,water
+c202,ಪ್ರತಿದಿನ ಸಂಜೆ ಕಡಿಮೆ ವೋಲ್ಟೇಜ್ ಸಮಸ್ಯೆ ಇದೆ,electricity,Medium,Kannada,ಪ್ರತಿದಿನ ಸಂಜೆ ಕಡಿಮೆ ವೋಲ್ಟೇಜ್ ಸಮಸ್ಯೆ ಇದೆ,water
+c203,ರಸ್ತೆಯ ವಿದ್ಯುತ್ ಮೀಟರ್ ಬಾಕ್ಸ್ ತೆರೆದಿದೆ,electricity,Medium,Kannada,ರಸ್ತೆಯ ವಿದ್ಯುತ್ ಮೀಟರ್ ಬಾಕ್ಸ್ ತೆರೆದಿದೆ,electricity
+c204,ಅಪಾರ್ಟ್‌ಮೆಂಟ್‌ನ ಮೆಟ್ಟಿಲು ದೀಪಗಳು ಕೆಲಸ ಮಾಡುತ್ತಿಲ್ಲ,electricity,Medium,Kannada,ಅಪಾರ್ಟ್‌ಮೆಂಟ್‌ನ ಮೆಟ್ಟಿಲು ದೀಪಗಳು ಕೆಲಸ ಮಾಡುತ್ತಿಲ್ಲ,electricity
+c205,ರಾತ್ರಿ ಸಮಯದಲ್ಲಿ ವಿದ್ಯುತ್ ಆಗಾಗ್ಗೆ ಕಡಿತವಾಗುತ್ತಿದೆ,electricity,Medium,Kannada,ರಾತ್ರಿ ಸಮಯದಲ್ಲಿ ವಿದ್ಯುತ್ ಆಗಾಗ್ಗೆ ಕಡಿತವಾಗುತ್ತಿದೆ,electricity
+c206,ವಿದ್ಯುತ್ ಬಿಲ್‌ನಲ್ಲಿ ಹೆಚ್ಚು ಮೊತ್ತ ಬಂದಿದೆ,electricity,Low,Kannada,ವಿದ್ಯುತ್ ಬಿಲ್‌ನಲ್ಲಿ ಹೆಚ್ಚು ಮೊತ್ತ ಬಂದಿದೆ,electricity
+c207,ವಿದ್ಯುತ್ ಸಂಪರ್ಕದ ಮಾಲೀಕರ ಹೆಸರನ್ನು ಬದಲಾಯಿಸಬೇಕು,electricity,Low,Kannada,ವಿದ್ಯುತ್ ಸಂಪರ್ಕದ ಮಾಲೀಕರ ಹೆಸರನ್ನು ಬದಲಾಯಿಸಬೇಕು,electricity
+c208,ವಿದ್ಯುತ್ ಬಿಲ್ ಆನ್‌ಲೈನ್‌ನಲ್ಲಿ ಪಾವತಿಸುವ ವಿಧಾನ ತಿಳಿಸಿ,electricity,Low,Kannada,ವಿದ್ಯುತ್ ಬಿಲ್ ಆನ್‌ಲೈನ್‌ನಲ್ಲಿ ಪಾವತಿಸುವ ವಿಧಾನ ತಿಳಿಸಿ,electricity
+c209,ಹೊಸ ವಿದ್ಯುತ್ ಸಂಪರ್ಕಕ್ಕೆ ಅರ್ಜಿ ಸಲ್ಲಿಸಬೇಕು,electricity,Low,Kannada,ಹೊಸ ವಿದ್ಯುತ್ ಸಂಪರ್ಕಕ್ಕೆ ಅರ್ಜಿ ಸಲ್ಲಿಸಬೇಕು,electricity
+c210,ವಿದ್ಯುತ್ ಬಿಲ್‌ನ ಪ್ರತಿಯನ್ನು ಇಮೇಲ್ ಮೂಲಕ ಕಳುಹಿಸಿ,electricity,Low,Kannada,ವಿದ್ಯುತ್ ಬಿಲ್‌ನ ಪ್ರತಿಯನ್ನು ಇಮೇಲ್ ಮೂಲಕ ಕಳುಹಿಸಿ,electricity
+c211,ಶಾಲೆಯ ಮುಂದೆ ಚರಂಡಿ ನೀರು ರಸ್ತೆಗೆ ಹರಿಯುತ್ತಿದೆ,sanitation,High,Kannada,ಶಾಲೆಯ ಮುಂದೆ ಚರಂಡಿ ನೀರು ರಸ್ತೆಗೆ ಹರಿಯುತ್ತಿದೆ,roads
+c212,ಹತ್ತು ದಿನಗಳಿಂದ ಕಸ ಸಂಗ್ರಹಿಸಲು ವಾಹನ ಬಂದಿಲ್ಲ,sanitation,High,Kannada,ಹತ್ತು ದಿನಗಳಿಂದ ಕಸ ಸಂಗ್ರಹಿಸಲು ವಾಹನ ಬಂದಿಲ್ಲ,water
+c213,ಬಸ್ ನಿಲ್ದಾಣದ ಬಳಿ ತೆರೆದ ಮ್ಯಾನ್‌ಹೋಲ್ ಇದೆ,sanitation,High,Kannada,ಬಸ್ ನಿಲ್ದಾಣದ ಬಳಿ ತೆರೆದ ಮ್ಯಾನ್‌ಹೋಲ್ ಇದೆ,roads
+c214,ರಸ್ತೆಯಲ್ಲಿ ಸತ್ತ ಪ್ರಾಣಿ ಬಿದ್ದಿದ್ದು ದುರ್ವಾಸನೆ ಬರುತ್ತಿದೆ,sanitation,High,Kannada,ರಸ್ತೆಯಲ್ಲಿ ಸತ್ತ ಪ್ರಾಣಿ ಬಿದ್ದಿದ್ದು ದುರ್ವಾಸನೆ ಬರುತ್ತಿದೆ,roads
+c215,ತೆರೆದ ಚರಂಡಿಯಿಂದ ಕೊಳಕು ನೀರು ಮನೆಗಳಿಗೆ ಬರುತ್ತಿದೆ,sanitation,High,Kannada,ತೆರೆದ ಚರಂಡಿಯಿಂದ ಕೊಳಕು ನೀರು ಮನೆಗಳಿಗೆ ಬರುತ್ತಿದೆ,water
+c216,ನಮ್ಮ ಬೀದಿಯಲ್ಲಿ ಕಸ ವಾಹನ ಸರಿಯಾಗಿ ಬರುತ್ತಿಲ್ಲ,sanitation,Medium,Kannada,ನಮ್ಮ ಬೀದಿಯಲ್ಲಿ ಕಸ ವಾಹನ ಸರಿಯಾಗಿ ಬರುತ್ತಿಲ್ಲ,water
+c217,ಸಾರ್ವಜನಿಕ ಶೌಚಾಲಯ ತುಂಬಾ ಅಶುಚಿಯಾಗಿದೆ,sanitation,Medium,Kannada,ಸಾರ್ವಜನಿಕ ಶೌಚಾಲಯ ತುಂಬಾ ಅಶುಚಿಯಾಗಿದೆ,sanitation
+c218,ಚರಂಡಿಯಲ್ಲಿ ಪ್ಲಾಸ್ಟಿಕ್ ಕಸ ತುಂಬಿಕೊಂಡಿದೆ,sanitation,Medium,Kannada,ಚರಂಡಿಯಲ್ಲಿ ಪ್ಲಾಸ್ಟಿಕ್ ಕಸ ತುಂಬಿಕೊಂಡಿದೆ,roads
+c219,ಖಾಲಿ ಜಾಗದಲ್ಲಿ ನೀರು ನಿಂತು ಸೊಳ್ಳೆಗಳು ಹೆಚ್ಚಾಗಿವೆ,sanitation,Medium,Kannada,ಖಾಲಿ ಜಾಗದಲ್ಲಿ ನೀರು ನಿಂತು ಸೊಳ್ಳೆಗಳು ಹೆಚ್ಚಾಗಿವೆ,water
+c220,ರಸ್ತೆಯ ಬದಿಯ ಕಸದ ತೊಟ್ಟಿ ತುಂಬಿ ಹೋಗಿದೆ,sanitation,Medium,Kannada,ರಸ್ತೆಯ ಬದಿಯ ಕಸದ ತೊಟ್ಟಿ ತುಂಬಿ ಹೋಗಿದೆ,roads
+c221,ಉದ್ಯಾನವನದಲ್ಲಿ ಹೆಚ್ಚುವರಿ ಕಸದ ತೊಟ್ಟಿಗಳನ್ನು ಅಳವಡಿಸಿ,sanitation,Low,Kannada,ಉದ್ಯಾನವನದಲ್ಲಿ ಹೆಚ್ಚುವರಿ ಕಸದ ತೊಟ್ಟಿಗಳನ್ನು ಅಳವಡಿಸಿ,sanitation
+c222,ಕಸ ವಿಂಗಡಣೆ ಕುರಿತು ಮಾಹಿತಿ ಫಲಕ ಅಳವಡಿಸಿ,sanitation,Low,Kannada,ಕಸ ವಿಂಗಡಣೆ ಕುರಿತು ಮಾಹಿತಿ ಫಲಕ ಅಳವಡಿಸಿ,roads
+c223,ರಸ್ತೆ ಸ್ವಚ್ಛಗೊಳಿಸುವ ಸಮಯವನ್ನು ತಿಳಿಸಿ,sanitation,Low,Kannada,ರಸ್ತೆ ಸ್ವಚ್ಛಗೊಳಿಸುವ ಸಮಯವನ್ನು ತಿಳಿಸಿ,roads
+c224,ಸಾರ್ವಜನಿಕ ಶೌಚಾಲಯವನ್ನು ಸ್ವಚ್ಛಗೊಳಿಸಲು ವಿನಂತಿ,sanitation,Low,Kannada,ಸಾರ್ವಜನಿಕ ಶೌಚಾಲಯವನ್ನು ಸ್ವಚ್ಛಗೊಳಿಸಲು ವಿನಂತಿ,sanitation
+c225,ಕಸ ಸಂಗ್ರಹಣೆಯ ಸಹಾಯವಾಣಿ ಸಂಖ್ಯೆಯನ್ನು ತಿಳಿಸಿ,sanitation,Low,Kannada,ಕಸ ಸಂಗ್ರಹಣೆಯ ಸಹಾಯವಾಣಿ ಸಂಖ್ಯೆಯನ್ನು ತಿಳಿಸಿ,sanitation
+c226,ಶಾಲೆಯ ಬಳಿ ರಸ್ತೆಯಲ್ಲಿ ದೊಡ್ಡ ಗುಂಡಿ ಉಂಟಾಗಿದೆ,roads,High,Kannada,ಶಾಲೆಯ ಬಳಿ ರಸ್ತೆಯಲ್ಲಿ ದೊಡ್ಡ ಗುಂಡಿ ಉಂಟಾಗಿದೆ,roads
+c227,ಮುಖ್ಯ ರಸ್ತೆಯ ಮಧ್ಯದಲ್ಲಿ ಮ್ಯಾನ್‌ಹೋಲ್ ಮುಚ್ಚಳ ಕಾಣೆಯಾಗಿದೆ,roads,High,Kannada,ಮುಖ್ಯ ರಸ್ತೆಯ ಮಧ್ಯದಲ್ಲಿ ಮ್ಯಾನ್‌ಹೋಲ್ ಮುಚ್ಚಳ ಕಾಣೆಯಾಗಿದೆ,roads
+c228,ಮರ ಬಿದ್ದು ಹೆದ್ದಾರಿಯಲ್ಲಿ ವಾಹನ ಸಂಚಾರ ಸ್ಥಗಿತಗೊಂಡಿದೆ,roads,High,Kannada,ಮರ ಬಿದ್ದು ಹೆದ್ದಾರಿಯಲ್ಲಿ ವಾಹನ ಸಂಚಾರ ಸ್ಥಗಿತಗೊಂಡಿದೆ,sanitation
+c229,ಸೇತುವೆಯ ತಡೆಗೋಡೆ ಮುರಿದು ಬೀಳುವ ಅಪಾಯವಿದೆ,roads,High,Kannada,ಸೇತುವೆಯ ತಡೆಗೋಡೆ ಮುರಿದು ಬೀಳುವ ಅಪಾಯವಿದೆ,electricity
+c230,ಗುಂಡಿಗೆ ಬಿದ್ದು ಬೈಕ್ ಸವಾರ ಗಾಯಗೊಂಡಿದ್ದಾನೆ,roads,High,Kannada,ಗುಂಡಿಗೆ ಬಿದ್ದು ಬೈಕ್ ಸವಾರ ಗಾಯಗೊಂಡಿದ್ದಾನೆ,sanitation
+c231,ಬಸ್ ನಿಲ್ದಾಣದ ರಸ್ತೆಯಲ್ಲಿ ಅನೇಕ ಸಣ್ಣ ಗುಂಡಿಗಳಿವೆ,roads,Medium,Kannada,ಬಸ್ ನಿಲ್ದಾಣದ ರಸ್ತೆಯಲ್ಲಿ ಅನೇಕ ಸಣ್ಣ ಗುಂಡಿಗಳಿವೆ,roads
+c232,ಮಾರುಕಟ್ಟೆಯ ಮುಂದೆ ಪಾದಚಾರಿ ಮಾರ್ಗದ ಕಲ್ಲುಗಳು ಮುರಿದಿವೆ,roads,Medium,Kannada,ಮಾರುಕಟ್ಟೆಯ ಮುಂದೆ ಪಾದಚಾರಿ ಮಾರ್ಗದ ಕಲ್ಲುಗಳು ಮುರಿದಿವೆ,sanitation
+c233,ಸಂಚಾರ ಸಂಕೇತ ದೀಪ ಕೆಲಸ ಮಾಡುತ್ತಿಲ್ಲ,roads,Medium,Kannada,ಸಂಚಾರ ಸಂಕೇತ ದೀಪ ಕೆಲಸ ಮಾಡುತ್ತಿಲ್ಲ,electricity
+c234,ರಸ್ತೆಯ ವೇಗ ತಡೆ ತುಂಬಾ ಎತ್ತರವಾಗಿದೆ,roads,Medium,Kannada,ರಸ್ತೆಯ ವೇಗ ತಡೆ ತುಂಬಾ ಎತ್ತರವಾಗಿದೆ,roads
+c235,ರಸ್ತೆಯ ಬದಿಯಲ್ಲಿ ನಿರ್ಮಾಣ ತ್ಯಾಜ್ಯ ಬಿದ್ದಿದೆ,roads,Medium,Kannada,ರಸ್ತೆಯ ಬದಿಯಲ್ಲಿ ನಿರ್ಮಾಣ ತ್ಯಾಜ್ಯ ಬಿದ್ದಿದೆ,roads
+c236,ರಸ್ತೆಯ ವಿಭಜಕಕ್ಕೆ ಹೊಸ ಬಣ್ಣ ಹಚ್ಚಿ,roads,Low,Kannada,ರಸ್ತೆಯ ವಿಭಜಕಕ್ಕೆ ಹೊಸ ಬಣ್ಣ ಹಚ್ಚಿ,roads
+c237,ಜಂಕ್ಷನ್‌ನಲ್ಲಿ ದಿಕ್ಕು ಸೂಚಿಸುವ ಫಲಕ ಅಳವಡಿಸಿ,roads,Low,Kannada,ಜಂಕ್ಷನ್‌ನಲ್ಲಿ ದಿಕ್ಕು ಸೂಚಿಸುವ ಫಲಕ ಅಳವಡಿಸಿ,sanitation
+c238,ನಮ್ಮ ರಸ್ತೆಯ ಹೆಸರಿನ ಫಲಕ ಕಾಣೆಯಾಗಿದೆ,roads,Low,Kannada,ನಮ್ಮ ರಸ್ತೆಯ ಹೆಸರಿನ ಫಲಕ ಕಾಣೆಯಾಗಿದೆ,roads
+c239,ಬಸ್ ನಿಲ್ದಾಣದಲ್ಲಿ ಪ್ರಯಾಣಿಕರಿಗಾಗಿ ಆಶ್ರಯ ನಿರ್ಮಿಸಿ,roads,Low,Kannada,ಬಸ್ ನಿಲ್ದಾಣದಲ್ಲಿ ಪ್ರಯಾಣಿಕರಿಗಾಗಿ ಆಶ್ರಯ ನಿರ್ಮಿಸಿ,sanitation
+c240,ರಸ್ತೆಯ ಬದಿಯ ಗಿಡಗಳನ್ನು ಕತ್ತರಿಸಿ ಸ್ವಚ್ಛಗೊಳಿಸಿ,roads,Low,Kannada,ರಸ್ತೆಯ ಬದಿಯ ಗಿಡಗಳನ್ನು ಕತ್ತರಿಸಿ ಸ್ವಚ್ಛಗೊಳಿಸಿ,sanitation
+c241,எங்கள் பகுதியில் நான்கு நாட்களாக குடிநீர் வரவில்லை,water,High,Tamil,எங்கள் பகுதியில் நான்கு நாட்களாக குடிநீர் வரவில்லை,water
+c242,குழாய் நீரில் அழுக்கு கலந்த நீர் வருகிறது,water,High,Tamil,குழாய் நீரில் அழுக்கு கலந்த நீர் வருகிறது,water
+c243,முக்கிய குடிநீர் குழாய் உடைந்து சாலையில் தண்ணீர் தேங்குகிறது,water,High,Tamil,முக்கிய குடிநீர் குழாய் உடைந்து சாலையில் தண்ணீர் தேங்குகிறது,water
+c244,மருத்துவமனை வார்டுக்கு குடிநீர் விநியோகம் நிறுத்தப்பட்டுள்ளது,water,High,Tamil,மருத்துவமனை வார்டுக்கு குடிநீர் விநியோகம் நிறுத்தப்பட்டுள்ளது,water
+c245,எங்கள் குடியிருப்பின் மேல்நிலை நீர்த்தேக்க தொட்டி நிரம்பி வழிகிறது,water,High,Tamil,எங்கள் குடியிருப்பின் மேல்நிலை நீர்த்தேக்க தொட்டி நிரம்பி வழிகிறது,sanitation
+c246,எங்கள் தெருவில் காலையில் தண்ணீர் அழுத்தம் மிகவும் குறைவாக உள்ளது,water,Medium,Tamil,எங்கள் தெருவில் காலையில் தண்ணீர் அழுத்தம் மிகவும் குறைவாக உள்ளது,electricity
+c247,இந்த வாரம் எங்கள் பகுதிக்கு தண்ணீர் லாரி வரவில்லை,water,Medium,Tamil,இந்த வாரம் எங்கள் பகுதிக்கு தண்ணீர் லாரி வரவில்லை,water
+c248,தினமும் மாலையில் குடிநீர் விநியோகம் நிறுத்தப்படுகிறது,water,Medium,Tamil,தினமும் மாலையில் குடிநீர் விநியோகம் நிறுத்தப்படுகிறது,water
+c249,பேருந்து நிலையம் அருகே குடிநீர் குழாயில் கசிவு உள்ளது,water,Medium,Tamil,பேருந்து நிலையம் அருகே குடிநீர் குழாயில் கசிவு உள்ளது,water
+c250,குழாய் நீரில் துர்நாற்றம் வருகிறது,water,Medium,Tamil,குழாய் நீரில் துர்நாற்றம் வருகிறது,water
+c251,எனது குடிநீர் கட்டணத்தில் தவறான தொகை குறிப்பிடப்பட்டுள்ளது,water,Low,Tamil,எனது குடிநீர் கட்டணத்தில் தவறான தொகை குறிப்பிடப்பட்டுள்ளது,water
+c252,குடிநீர் இணைப்பில் உரிமையாளர் பெயரை மாற்ற வேண்டும்,water,Low,Tamil,குடிநீர் இணைப்பில் உரிமையாளர் பெயரை மாற்ற வேண்டும்,water
+c253,புதிய குடிநீர் இணைப்புக்கு விண்ணப்பிக்கும் முறை என்ன,water,Low,Tamil,புதிய குடிநீர் இணைப்புக்கு விண்ணப்பிக்கும் முறை என்ன,water
+c254,குடிநீர் மீட்டர் வேலை செய்யவில்லை,water,Low,Tamil,குடிநீர் மீட்டர் வேலை செய்யவில்லை,water
+c255,குடிநீர் கட்டணம் செலுத்த கடைசி தேதியை நீட்டிக்கவும்,water,Low,Tamil,குடிநீர் கட்டணம் செலுத்த கடைசி தேதியை நீட்டிக்கவும்,water
+c256,எங்கள் பகுதியில் மூன்று நாட்களாக மின்சாரம் இல்லை,electricity,High,Tamil,எங்கள் பகுதியில் மூன்று நாட்களாக மின்சாரம் இல்லை,electricity
+c257,மின்மாற்றியிலிருந்து தீப்பொறிகள் வருகின்றன,electricity,High,Tamil,மின்மாற்றியிலிருந்து தீப்பொறிகள் வருகின்றன,electricity
+c258,பள்ளி வாசல் அருகே மின்கம்பி தாழ்வாக தொங்குகிறது,electricity,High,Tamil,பள்ளி வாசல் அருகே மின்கம்பி தாழ்வாக தொங்குகிறது,sanitation
+c259,மின்கம்பம் சாய்ந்து விழும் அபாயத்தில் உள்ளது,electricity,High,Tamil,மின்கம்பம் சாய்ந்து விழும் அபாயத்தில் உள்ளது,roads
+c260,மின்சார பெட்டியிலிருந்து புகை வருகிறது,electricity,High,Tamil,மின்சார பெட்டியிலிருந்து புகை வருகிறது,electricity
+c261,எங்கள் தெருவில் தெருவிளக்கு ஒரு வாரமாக எரியவில்லை,electricity,Medium,Tamil,எங்கள் தெருவில் தெருவிளக்கு ஒரு வாரமாக எரியவில்லை,water
+c262,மாலை நேரங்களில் குறைந்த மின்னழுத்த பிரச்சினை உள்ளது,electricity,Medium,Tamil,மாலை நேரங்களில் குறைந்த மின்னழுத்த பிரச்சினை உள்ளது,electricity
+c263,சாலையோர மின்சார மீட்டர் பெட்டி திறந்த நிலையில் உள்ளது,electricity,Medium,Tamil,சாலையோர மின்சார மீட்டர் பெட்டி திறந்த நிலையில் உள்ளது,electricity
+c264,குடியிருப்பு கட்டிடத்தின் படிக்கட்டு விளக்குகள் வேலை செய்யவில்லை,electricity,Medium,Tamil,குடியிருப்பு கட்டிடத்தின் படிக்கட்டு விளக்குகள் வேலை செய்யவில்லை,roads
+c265,இரவு நேரங்களில் அடிக்கடி மின்தடை ஏற்படுகிறது,electricity,Medium,Tamil,இரவு நேரங்களில் அடிக்கடி மின்தடை ஏற்படுகிறது,electricity
+c266,மின்சார கட்டணத்தில் வழக்கத்தை விட அதிக தொகை வந்துள்ளது,electricity,Low,Tamil,மின்சார கட்டணத்தில் வழக்கத்தை விட அதிக தொகை வந்துள்ளது,electricity
+c267,மின்சார இணைப்பின் உரிமையாளர் பெயரை மாற்ற வேண்டும்,electricity,Low,Tamil,மின்சார இணைப்பின் உரிமையாளர் பெயரை மாற்ற வேண்டும்,electricity
+c268,மின்சார கட்டணத்தை இணையத்தில் செலுத்துவது எப்படி,electricity,Low,Tamil,மின்சார கட்டணத்தை இணையத்தில் செலுத்துவது எப்படி,electricity
+c269,புதிய மின்சார இணைப்புக்கு விண்ணப்பிக்க வேண்டும்,electricity,Low,Tamil,புதிய மின்சார இணைப்புக்கு விண்ணப்பிக்க வேண்டும்,water
+c270,மின்சார கட்டண ரசீதை மின்னஞ்சலில் அனுப்பவும்,electricity,Low,Tamil,மின்சார கட்டண ரசீதை மின்னஞ்சலில் அனுப்பவும்,electricity
+c271,தொடக்கப்பள்ளி முன்பு சாக்கடை நீர் சாலையில் ஓடுகிறது,sanitation,High,Tamil,தொடக்கப்பள்ளி முன்பு சாக்கடை நீர் சாலையில் ஓடுகிறது,roads
+c272,பத்து நாட்களாக குப்பை வண்டி வரவில்லை,sanitation,High,Tamil,பத்து நாட்களாக குப்பை வண்டி வரவில்லை,water
+c273,பேருந்து நிலையம் அருகே திறந்த நிலையில் சாக்கடை குழி உள்ளது,sanitation,High,Tamil,பேருந்து நிலையம் அருகே திறந்த நிலையில் சாக்கடை குழி உள்ளது,roads
+c274,சாலையில் இறந்த விலங்கு கிடப்பதால் துர்நாற்றம் வீசுகிறது,sanitation,High,Tamil,சாலையில் இறந்த விலங்கு கிடப்பதால் துர்நாற்றம் வீசுகிறது,water
+c275,திறந்த சாக்கடையிலிருந்து கழிவுநீர் வீடுகளுக்குள் வருகிறது,sanitation,High,Tamil,திறந்த சாக்கடையிலிருந்து கழிவுநீர் வீடுகளுக்குள் வருகிறது,sanitation
+c276,எங்கள் தெருவிற்கு குப்பை சேகரிக்கும் வாகனம் சரியாக வருவதில்லை,sanitation,Medium,Tamil,எங்கள் தெருவிற்கு குப்பை சேகரிக்கும் வாகனம் சரியாக வருவதில்லை,sanitation
+c277,பொது கழிப்பிடம் மிகவும் அசுத்தமாக உள்ளது,sanitation,Medium,Tamil,பொது கழிப்பிடம் மிகவும் அசுத்தமாக உள்ளது,roads
+c278,சாக்கடையில் பிளாஸ்டிக் கழிவுகள் அடைத்துள்ளன,sanitation,Medium,Tamil,சாக்கடையில் பிளாஸ்டிக் கழிவுகள் அடைத்துள்ளன,sanitation
+c279,காலி இடத்தில் தண்ணீர் தேங்குவதால் கொசுக்கள் அதிகமாகின்றன,sanitation,Medium,Tamil,காலி இடத்தில் தண்ணீர் தேங்குவதால் கொசுக்கள் அதிகமாகின்றன,water
+c280,சந்தை அருகிலுள்ள குப்பைத் தொட்டி நிரம்பி வழிகிறது,sanitation,Medium,Tamil,சந்தை அருகிலுள்ள குப்பைத் தொட்டி நிரம்பி வழிகிறது,sanitation
+c281,பூங்காவில் கூடுதல் குப்பைத் தொட்டிகள் அமைக்கவும்,sanitation,Low,Tamil,பூங்காவில் கூடுதல் குப்பைத் தொட்டிகள் அமைக்கவும்,sanitation
+c282,குப்பைகளைப் பிரித்து சேகரிப்பது குறித்து அறிவிப்பு பலகை வைக்கவும்,sanitation,Low,Tamil,குப்பைகளைப் பிரித்து சேகரிப்பது குறித்து அறிவிப்பு பலகை வைக்கவும்,sanitation
+c283,தெருவை சுத்தம் செய்யும் நேரத்தை அறிவிக்கவும்,sanitation,Low,Tamil,தெருவை சுத்தம் செய்யும் நேரத்தை அறிவிக்கவும்,roads
+c284,பொது கழிப்பிடத்தை சுத்தம் செய்யுமாறு கோரிக்கை,sanitation,Low,Tamil,பொது கழிப்பிடத்தை சுத்தம் செய்யுமாறு கோரிக்கை,roads
+c285,குப்பை சேகரிப்பு உதவி எண் என்ன,sanitation,Low,Tamil,குப்பை சேகரிப்பு உதவி எண் என்ன,sanitation
+c286,பள்ளி அருகே சாலையில் பெரிய பள்ளம் ஏற்பட்டுள்ளது,roads,High,Tamil,பள்ளி அருகே சாலையில் பெரிய பள்ளம் ஏற்பட்டுள்ளது,roads
+c287,முக்கிய சாலையின் நடுவில் பாதாள சாக்கடை மூடி காணவில்லை,roads,High,Tamil,முக்கிய சாலையின் நடுவில் பாதாள சாக்கடை மூடி காணவில்லை,roads
+c288,மரம் விழுந்ததால் நெடுஞ்சாலையில் போக்குவரத்து தடைப்பட்டுள்ளது,roads,High,Tamil,மரம் விழுந்ததால் நெடுஞ்சாலையில் போக்குவரத்து தடைப்பட்டுள்ளது,roads
+c289,பாலத்தின் தடுப்புச் சுவர் உடைந்து விழும் அபாயம் உள்ளது,roads,High,Tamil,பாலத்தின் தடுப்புச் சுவர் உடைந்து விழும் அபாயம் உள்ளது,roads
+c290,சாலை பள்ளத்தில் விழுந்து இருசக்கர வாகன ஓட்டி காயமடைந்தார்,roads,High,Tamil,சாலை பள்ளத்தில் விழுந்து இருசக்கர வாகன ஓட்டி காயமடைந்தார்,roads
+c291,பேருந்து நிலையம் அருகே சாலையில் பல சிறிய பள்ளங்கள் உள்ளன,roads,Medium,Tamil,பேருந்து நிலையம் அருகே சாலையில் பல சிறிய பள்ளங்கள் உள்ளன,sanitation
+c292,சந்தை முன்புள்ள நடைபாதை கற்கள் உடைந்துள்ளன,roads,Medium,Tamil,சந்தை முன்புள்ள நடைபாதை கற்கள் உடைந்துள்ளன,sanitation
+c293,சந்திப்பில் போக்குவரத்து சிக்னல் வேலை செய்யவில்லை,roads,Medium,Tamil,சந்திப்பில் போக்குவரத்து சிக்னல் வேலை செய்யவில்லை,roads
+c294,சாலையில் உள்ள வேகத்தடை மிகவும் உயரமாக உள்ளது,roads,Medium,Tamil,சாலையில் உள்ள வேகத்தடை மிகவும் உயரமாக உள்ளது,roads
+c295,சாலையோரத்தில் கட்டுமான கழிவுகள் குவிக்கப்பட்டுள்ளன,roads,Medium,Tamil,சாலையோரத்தில் கட்டுமான கழிவுகள் குவிக்கப்பட்டுள்ளன,roads
+c296,சாலை நடுவில் உள்ள தடுப்புக்கு புதிய வண்ணம் பூசவும்,roads,Low,Tamil,சாலை நடுவில் உள்ள தடுப்புக்கு புதிய வண்ணம் பூசவும்,roads
+c297,சந்திப்பில் திசை காட்டும் பலகை அமைக்கவும்,roads,Low,Tamil,சந்திப்பில் திசை காட்டும் பலகை அமைக்கவும்,roads
+c298,எங்கள் சாலையின் பெயர் பலகை காணவில்லை,roads,Low,Tamil,எங்கள் சாலையின் பெயர் பலகை காணவில்லை,roads
+c299,பேருந்து நிறுத்தத்தில் பயணிகளுக்கு நிழற்குடை அமைக்கவும்,roads,Low,Tamil,பேருந்து நிறுத்தத்தில் பயணிகளுக்கு நிழற்குடை அமைக்கவும்,roads
+c300,சாலையோரத்தில் உள்ள செடிகளை வெட்டி சுத்தம் செய்யவும்,roads,Low,Tamil,சாலையோரத்தில் உள்ள செடிகளை வெட்டி சுத்தம் செய்யவும்,roads
+c301,ഞങ്ങളുടെ പ്രദേശത്ത് മൂന്ന് ദിവസമായി വെള്ളം വരുന്നില്ല,water,High,Malayalam,ഞങ്ങളുടെ പ്രദേശത്ത് മൂന്ന് ദിവസമായി വെള്ളം വരുന്നില്ല,electricity
+c302,കുടിവെള്ളത്തിൽ മണ്ണും ചെളിയും കലർന്നാണ് വരുന്നത്,water,High,Malayalam,കുടിവെള്ളത്തിൽ മണ്ണും ചെളിയും കലർന്നാണ് വരുന്നത്,water
+c303,പ്രധാന പൈപ്പ് പൊട്ടി റോഡിലൂടെ വെള്ളം ഒഴുകുന്നു,water,Medium,Malayalam,പ്രധാന പൈപ്പ് പൊട്ടി റോഡിലൂടെ വെള്ളം ഒഴുകുന്നു,roads
+c304,ആശുപത്രിയിലേക്കുള്ള ജലവിതരണം ഇന്നലെ മുതൽ നിലച്ചിരിക്കുകയാണ്,water,High,Malayalam,ആശുപത്രിയിലേക്കുള്ള ജലവിതരണം ഇന്നലെ മുതൽ നിലച്ചിരിക്കുകയാണ്,sanitation
+c305,വീട്ടിലെ ടാപ്പിൽ വെള്ളത്തിന്റെ മർദ്ദം വളരെ കുറവാണ്,water,Medium,Malayalam,വീട്ടിലെ ടാപ്പിൽ വെള്ളത്തിന്റെ മർദ്ദം വളരെ കുറവാണ്,water
+c306,പൊതു ടാപ്പ് തകരാറിലായതിനാൽ നാട്ടുകാർക്ക് വെള്ളം ലഭിക്കുന്നില്ല,water,Medium,Malayalam,പൊതു ടാപ്പ് തകരാറിലായതിനാൽ നാട്ടുകാർക്ക് വെള്ളം ലഭിക്കുന്നില്ല,water
+c307,ഞങ്ങളുടെ കോളനിയിലെ ജലടാങ്ക് നിറഞ്ഞ് വെള്ളം പാഴാകുന്നു,water,Low,Malayalam,ഞങ്ങളുടെ കോളനിയിലെ ജലടാങ്ക് നിറഞ്ഞ് വെള്ളം പാഴാകുന്നു,water
+c308,"വെള്ളത്തിന് ദുർഗന്ധമുണ്ട്, കുടിക്കാൻ കഴിയുന്നില്ല",water,High,Malayalam,"വെള്ളത്തിന് ദുർഗന്ധമുണ്ട്, കുടിക്കാൻ കഴിയുന്നില്ല",water
+c309,കഴിഞ്ഞ ഒരാഴ്ചയായി നിശ്ചിത സമയത്ത് വെള്ളം ലഭിക്കുന്നില്ല,water,Medium,Malayalam,കഴിഞ്ഞ ഒരാഴ്ചയായി നിശ്ചിത സമയത്ത് വെള്ളം ലഭിക്കുന്നില്ല,electricity
+c310,പുതിയ വീട്ടിലേക്ക് ജല കണക്ഷൻ അനുവദിക്കണം,water,Low,Malayalam,പുതിയ വീട്ടിലേക്ക് ജല കണക്ഷൻ അനുവദിക്കണം,electricity
+c311,"വാട്ടർ മീറ്റർ പ്രവർത്തിക്കുന്നില്ല, പരിശോധന നടത്തണം",water,Low,Malayalam,"വാട്ടർ മീറ്റർ പ്രവർത്തിക്കുന്നില്ല, പരിശോധന നടത്തണം",electricity
+c312,വെള്ളക്കണക്ഷന്റെ ഉടമസ്ഥാവകാശം മാറ്റാൻ അപേക്ഷിക്കുന്നു,water,Low,Malayalam,വെള്ളക്കണക്ഷന്റെ ഉടമസ്ഥാവകാശം മാറ്റാൻ അപേക്ഷിക്കുന്നു,water
+c313,പൊതു കിണറിലെ മോട്ടോർ പ്രവർത്തിക്കാത്തതിനാൽ വെള്ളം എടുക്കാൻ കഴിയുന്നില്ല,water,Medium,Malayalam,പൊതു കിണറിലെ മോട്ടോർ പ്രവർത്തിക്കാത്തതിനാൽ വെള്ളം എടുക്കാൻ കഴിയുന്നില്ല,water
+c314,"വിതരണ പൈപ്പിൽ ചോർച്ചയുണ്ട്, ഉടൻ അറ്റകുറ്റപ്പണി വേണം",water,Medium,Malayalam,"വിതരണ പൈപ്പിൽ ചോർച്ചയുണ്ട്, ഉടൻ അറ്റകുറ്റപ്പണി വേണം",roads
+c315,സ്കൂളിലെ കുട്ടികൾക്ക് കുടിവെള്ളം ലഭിക്കുന്നില്ല,water,High,Malayalam,സ്കൂളിലെ കുട്ടികൾക്ക് കുടിവെള്ളം ലഭിക്കുന്നില്ല,sanitation
+c316,ഞങ്ങളുടെ പ്രദേശത്ത് ഇന്നലെ രാത്രി മുതൽ വൈദ്യുതി ഇല്ല,electricity,High,Malayalam,ഞങ്ങളുടെ പ്രദേശത്ത് ഇന്നലെ രാത്രി മുതൽ വൈദ്യുതി ഇല്ല,electricity
+c317,സ്കൂൾ കവാടത്തിന് സമീപം വൈദ്യുതി കമ്പി താഴ്ന്ന് തൂങ്ങുന്നു,electricity,High,Malayalam,സ്കൂൾ കവാടത്തിന് സമീപം വൈദ്യുതി കമ്പി താഴ്ന്ന് തൂങ്ങുന്നു,electricity
+c318,വൈദ്യുതി തൂൺ അപകടകരമായി ചരിഞ്ഞിരിക്കുകയാണ്,electricity,High,Malayalam,വൈദ്യുതി തൂൺ അപകടകരമായി ചരിഞ്ഞിരിക്കുകയാണ്,electricity
+c319,വീട്ടിലെ സ്വിച്ച് അമർത്തുമ്പോൾ വൈദ്യുതാഘാതം അനുഭവപ്പെടുന്നു,electricity,High,Malayalam,വീട്ടിലെ സ്വിച്ച് അമർത്തുമ്പോൾ വൈദ്യുതാഘാതം അനുഭവപ്പെടുന്നു,electricity
+c320,കഴിഞ്ഞ ഒരാഴ്ചയായി തെരുവുവിളക്ക് പ്രവർത്തിക്കുന്നില്ല,electricity,Medium,Malayalam,കഴിഞ്ഞ ഒരാഴ്ചയായി തെരുവുവിളക്ക് പ്രവർത്തിക്കുന്നില്ല,water
+c321,"വൈദ്യുതി മീറ്റർ ബോക്സിന്റെ മൂടി തുറന്നുകിടക്കുന്നു, വയറുകൾ പുറത്താണ്",electricity,High,Malayalam,"വൈദ്യുതി മീറ്റർ ബോക്സിന്റെ മൂടി തുറന്നുകിടക്കുന്നു, വയറുകൾ പുറത്താണ്",electricity
+c322,വൈകുന്നേരങ്ങളിൽ കുറഞ്ഞ വോൾട്ടേജ് കാരണം ഫാൻ പ്രവർത്തിക്കുന്നില്ല,electricity,Medium,Malayalam,വൈകുന്നേരങ്ങളിൽ കുറഞ്ഞ വോൾട്ടേജ് കാരണം ഫാൻ പ്രവർത്തിക്കുന്നില്ല,water
+c323,ട്രാൻസ്ഫോർമറിൽ നിന്ന് പുകയും കത്തുന്ന മണവും വരുന്നു,electricity,High,Malayalam,ട്രാൻസ്ഫോർമറിൽ നിന്ന് പുകയും കത്തുന്ന മണവും വരുന്നു,sanitation
+c324,പുതിയ വൈദ്യുതി കണക്ഷന് അപേക്ഷിക്കണം,electricity,Low,Malayalam,പുതിയ വൈദ്യുതി കണക്ഷന് അപേക്ഷിക്കണം,electricity
+c325,വൈദ്യുതി ബില്ലിൽ തെറ്റായ തുക രേഖപ്പെടുത്തിയിട്ടുണ്ട്,electricity,Low,Malayalam,വൈദ്യുതി ബില്ലിൽ തെറ്റായ തുക രേഖപ്പെടുത്തിയിട്ടുണ്ട്,electricity
+c326,വൈദ്യുതി മീറ്റർ റീഡിംഗ് പരിശോധിക്കണം,electricity,Low,Malayalam,വൈദ്യുതി മീറ്റർ റീഡിംഗ് പരിശോധിക്കണം,electricity
+c327,മഴ പെയ്താൽ വൈദ്യുതി പോസ്റ്റിന് സമീപം തീപ്പൊരി കാണുന്നു,electricity,High,Malayalam,മഴ പെയ്താൽ വൈദ്യുതി പോസ്റ്റിന് സമീപം തീപ്പൊരി കാണുന്നു,electricity
+c328,വീഥിയിലെ പല വീടുകളിലും ഇടയ്ക്കിടെ വൈദ്യുതി മുടങ്ങുന്നു,electricity,Medium,Malayalam,വീഥിയിലെ പല വീടുകളിലും ഇടയ്ക്കിടെ വൈദ്യുതി മുടങ്ങുന്നു,electricity
+c329,വീട്ടിലെ വയറിംഗ് പരിശോധിക്കാൻ ഉദ്യോഗസ്ഥരെ അയക്കണം,electricity,Medium,Malayalam,വീട്ടിലെ വയറിംഗ് പരിശോധിക്കാൻ ഉദ്യോഗസ്ഥരെ അയക്കണം,water
+c330,മാർക്കറ്റിന് സമീപമുള്ള തെരുവുവിളക്കുകൾ എല്ലാം അണഞ്ഞുകിടക്കുന്നു,electricity,Medium,Malayalam,മാർക്കറ്റിന് സമീപമുള്ള തെരുവുവിളക്കുകൾ എല്ലാം അണഞ്ഞുകിടക്കുന്നു,sanitation
+c331,പത്ത് ദിവസമായി ഞങ്ങളുടെ തെരുവിൽ മാലിന്യവണ്ടി വന്നിട്ടില്ല,sanitation,Medium,Malayalam,പത്ത് ദിവസമായി ഞങ്ങളുടെ തെരുവിൽ മാലിന്യവണ്ടി വന്നിട്ടില്ല,sanitation
+c332,സ്കൂളിന് മുന്നിലെ ഓടയിലെ മലിനജലം റോഡിലേക്ക് ഒഴുകുന്നു,sanitation,High,Malayalam,സ്കൂളിന് മുന്നിലെ ഓടയിലെ മലിനജലം റോഡിലേക്ക് ഒഴുകുന്നു,roads
+c333,ബസ് സ്റ്റാൻഡിന് സമീപമുള്ള തുറന്ന മാൻഹോളിന് മൂടിയില്ല,sanitation,High,Malayalam,ബസ് സ്റ്റാൻഡിന് സമീപമുള്ള തുറന്ന മാൻഹോളിന് മൂടിയില്ല,electricity
+c334,റോഡരികിൽ ചത്ത മൃഗം കിടന്ന് ദുർഗന്ധം പരക്കുന്നു,sanitation,Medium,Malayalam,റോഡരികിൽ ചത്ത മൃഗം കിടന്ന് ദുർഗന്ധം പരക്കുന്നു,roads
+c335,പൊതു ശൗചാലയം വളരെ വൃത്തിഹീനമാണ്,sanitation,Medium,Malayalam,പൊതു ശൗചാലയം വളരെ വൃത്തിഹീനമാണ്,sanitation
+c336,ഓടയിൽ പ്ലാസ്റ്റിക് മാലിന്യം അടിഞ്ഞ് വെള്ളം ഒഴുകുന്നില്ല,sanitation,Medium,Malayalam,ഓടയിൽ പ്ലാസ്റ്റിക് മാലിന്യം അടിഞ്ഞ് വെള്ളം ഒഴുകുന്നില്ല,sanitation
+c337,ഒഴിഞ്ഞ സ്ഥലത്ത് വെള്ളം കെട്ടിനിൽക്കുന്നതിനാൽ കൊതുകുകൾ വർധിക്കുന്നു,sanitation,Medium,Malayalam,ഒഴിഞ്ഞ സ്ഥലത്ത് വെള്ളം കെട്ടിനിൽക്കുന്നതിനാൽ കൊതുകുകൾ വർധിക്കുന്നു,water
+c338,ഞങ്ങളുടെ പ്രദേശത്തെ മാലിന്യക്കൂമ്പാരത്തിന് തീ വെച്ചിരിക്കുന്നു,sanitation,High,Malayalam,ഞങ്ങളുടെ പ്രദേശത്തെ മാലിന്യക്കൂമ്പാരത്തിന് തീ വെച്ചിരിക്കുന്നു,sanitation
+c339,പൊതു മാലിന്യപ്പെട്ടി നിറഞ്ഞ് മാലിന്യം റോഡിൽ ചിതറുന്നു,sanitation,Medium,Malayalam,പൊതു മാലിന്യപ്പെട്ടി നിറഞ്ഞ് മാലിന്യം റോഡിൽ ചിതറുന്നു,sanitation
+c340,വീടുകളിൽ നിന്ന് മാലിന്യം ശേഖരിക്കുന്ന സമയം അറിയിക്കണം,sanitation,Low,Malayalam,വീടുകളിൽ നിന്ന് മാലിന്യം ശേഖരിക്കുന്ന സമയം അറിയിക്കണം,sanitation
+c341,മാലിന്യം വേർതിരിച്ച് ശേഖരിക്കുന്ന സംവിധാനം ആരംഭിക്കണം,sanitation,Low,Malayalam,മാലിന്യം വേർതിരിച്ച് ശേഖരിക്കുന്ന സംവിധാനം ആരംഭിക്കണം,sanitation
+c342,പാർക്കിലെ ഇരിപ്പിടങ്ങളും പരിസരവും വൃത്തിയാക്കണം,sanitation,Low,Malayalam,പാർക്കിലെ ഇരിപ്പിടങ്ങളും പരിസരവും വൃത്തിയാക്കണം,roads
+c343,ഓടയിലെ മലിനജലം വീടിനുള്ളിലേക്ക് കയറുന്നു,sanitation,High,Malayalam,ഓടയിലെ മലിനജലം വീടിനുള്ളിലേക്ക് കയറുന്നു,roads
+c344,ആശുപത്രിക്ക് സമീപം മാലിന്യം കെട്ടിക്കിടക്കുന്നു,sanitation,High,Malayalam,ആശുപത്രിക്ക് സമീപം മാലിന്യം കെട്ടിക്കിടക്കുന്നു,sanitation
+c345,പൊതു ശൗചാലയത്തിൽ വെള്ളവും ശുചീകരണവും ലഭ്യമാക്കണം,sanitation,Medium,Malayalam,പൊതു ശൗചാലയത്തിൽ വെള്ളവും ശുചീകരണവും ലഭ്യമാക്കണം,sanitation
+c346,സ്കൂളിന് മുന്നിലെ റോഡിൽ വലിയ കുഴിയുണ്ട്,roads,Medium,Malayalam,സ്കൂളിന് മുന്നിലെ റോഡിൽ വലിയ കുഴിയുണ്ട്,roads
+c347,പാലത്തിന്റെ കൈവരി തകർന്നതിനാൽ അപകടസാധ്യതയുണ്ട്,roads,High,Malayalam,പാലത്തിന്റെ കൈവരി തകർന്നതിനാൽ അപകടസാധ്യതയുണ്ട്,water
+c348,മഴയ്ക്ക് ശേഷം റോഡിൽ വലിയ വിള്ളലുകളും കുഴികളും രൂപപ്പെട്ടു,roads,Medium,Malayalam,മഴയ്ക്ക് ശേഷം റോഡിൽ വലിയ വിള്ളലുകളും കുഴികളും രൂപപ്പെട്ടു,roads
+c349,പ്രധാന റോഡിൽ ശരിയായ ദിശാസൂചക ബോർഡുകൾ സ്ഥാപിക്കണം,roads,Low,Malayalam,പ്രധാന റോഡിൽ ശരിയായ ദിശാസൂചക ബോർഡുകൾ സ്ഥാപിക്കണം,roads
+c350,ജംഗ്ഷനിലെ ട്രാഫിക് സിഗ്നൽ പ്രവർത്തിക്കുന്നില്ല,roads,High,Malayalam,ജംഗ്ഷനിലെ ട്രാഫിക് സിഗ്നൽ പ്രവർത്തിക്കുന്നില്ല,electricity
+c351,കാൽനടപ്പാതയിലെ കല്ലുകൾ പൊട്ടി ആളുകൾ വീഴുന്നു,roads,Medium,Malayalam,കാൽനടപ്പാതയിലെ കല്ലുകൾ പൊട്ടി ആളുകൾ വീഴുന്നു,sanitation
+c352,റോഡിന്റെ നടുവിൽ തുറന്ന കുഴി അപകടമുണ്ടാക്കുന്നു,roads,High,Malayalam,റോഡിന്റെ നടുവിൽ തുറന്ന കുഴി അപകടമുണ്ടാക്കുന്നു,sanitation
+c353,ബസ് സ്റ്റോപ്പിൽ യാത്രക്കാർക്കായി കാത്തിരിപ്പുകേന്ദ്രം വേണം,roads,Low,Malayalam,ബസ് സ്റ്റോപ്പിൽ യാത്രക്കാർക്കായി കാത്തിരിപ്പുകേന്ദ്രം വേണം,sanitation
+c354,വാഹനങ്ങൾ അമിതവേഗത്തിൽ പോകുന്നതിനാൽ സ്പീഡ് ബ്രേക്കർ സ്ഥാപിക്കണം,roads,Medium,Malayalam,വാഹനങ്ങൾ അമിതവേഗത്തിൽ പോകുന്നതിനാൽ സ്പീഡ് ബ്രേക്കർ സ്ഥാപിക്കണം,sanitation
+c355,"റോഡരികിലെ കൈവരി തകർന്നിട്ടുണ്ട്, അറ്റകുറ്റപ്പണി വേണം",roads,Medium,Malayalam,"റോഡരികിലെ കൈവരി തകർന്നിട്ടുണ്ട്, അറ്റകുറ്റപ്പണി വേണം",roads
+c356,മാർക്കറ്റിന് മുന്നിലെ നടപ്പാത കച്ചവടക്കാർ കൈയേറിയിരിക്കുന്നു,roads,Low,Malayalam,മാർക്കറ്റിന് മുന്നിലെ നടപ്പാത കച്ചവടക്കാർ കൈയേറിയിരിക്കുന്നു,sanitation
+c357,മഴവെള്ളം ഒഴുകാൻ റോഡരികിൽ ഡ്രെയിനേജ് സൗകര്യം വേണം,roads,Medium,Malayalam,മഴവെള്ളം ഒഴുകാൻ റോഡരികിൽ ഡ്രെയിനേജ് സൗകര്യം വേണം,water
+c358,റോഡിലെ മുന്നറിയിപ്പ് ബോർഡ് വീണ് കിടക്കുന്നു,roads,Medium,Malayalam,റോഡിലെ മുന്നറിയിപ്പ് ബോർഡ് വീണ് കിടക്കുന്നു,sanitation
+c359,സ്കൂൾ പരിസരത്ത് സീബ്രാ ക്രോസിംഗ് വരയ്ക്കണം,roads,Low,Malayalam,സ്കൂൾ പരിസരത്ത് സീബ്രാ ക്രോസിംഗ് വരയ്ക്കണം,electricity
+c360,"രാത്രിയിൽ റോഡിലെ അപകടകരമായ കുഴി കാണാൻ കഴിയുന്നില്ല, മുന്നറിയിപ്പ് വേണം",roads,High,Malayalam,"രാത്രിയിൽ റോഡിലെ അപകടകരമായ കുഴി കാണാൻ കഴിയുന്നില്ല, മുന്നറിയിപ്പ് വേണം",roads
+c361,Engal area-la moonu naala thanni varala,water,High,Tamil-English,engal area-la moonu naala thanni varala,water
+c362,Tap water-la mann kalandhu brown colour-la varudhu,water,High,Tamil-English,tap water-la mann kalandhu brown colour-la varudhu,water
+c363,"Main pipe odanjirukku, road-la thanni waste aagudhu",water,Medium,Tamil-English,"main pipe odanjirukku, road-la thanni waste aagudhu",roads
+c364,Hospital-ku pogum water supply nethu lendhu stop aagiduchu,water,High,Tamil-English,hospital-ku pogum water supply nethu lendhu stop aagiduchu,water
+c365,Enga veettu tap-la water pressure romba kammiya irukku,water,Medium,Tamil-English,enga veettu tap-la water pressure romba kammiya irukku,water
+c366,"Public tap repair pannala, makkalukku thanni kidaikkala",water,Medium,Tamil-English,"public tap repair pannala, makkalukku thanni kidaikkala",water
+c367,Colony overhead tank nirambi thanni veliya vazhiyudhu,water,Low,Tamil-English,colony overhead tank nirambi thanni veliya vazhiyudhu,water
+c368,"Kudikkira thannila bad smell varudhu, use panna mudiyala",water,High,Tamil-English,"kudikkira thannila bad smell varudhu, use panna mudiyala",water
+c369,Oru vaarama regular time-ku water supply varala,water,Medium,Tamil-English,oru vaarama regular time-ku water supply varala,water
+c370,Pudhu veettukku water connection apply pannanum,water,Low,Tamil-English,pudhu veettukku water connection apply pannanum,water
+c371,"Water meter work aagala, check panni repair pannunga",water,Low,Tamil-English,"water meter work aagala, check panni repair pannunga",water
+c372,Water connection owner name change pannanum,water,Low,Tamil-English,water connection owner name change pannanum,water
+c373,"Public well motor work aagala, thanni edukka mudiyala",water,Medium,Tamil-English,"public well motor work aagala, thanni edukka mudiyala",water
+c374,"Street water pipe-la leakage irukku, seekiram fix pannunga",water,Medium,Tamil-English,"street water pipe-la leakage irukku, seekiram fix pannunga",water
+c375,School students-ku drinking water facility illa,water,High,Tamil-English,school students-ku drinking water facility illa,sanitation
+c376,Enga area-la nethu night lendhu current illa,electricity,High,Tamil-English,enga area-la nethu night lendhu current illa,electricity
+c377,School gate pakkathula electric wire romba low-va thongudhu,electricity,High,Tamil-English,school gate pakkathula electric wire romba low-va thongudhu,electricity
+c378,"Current pole saanjirukku, keezha vizha chance irukku",electricity,High,Tamil-English,"current pole saanjirukku, keezha vizha chance irukku",roads
+c379,Switch touch pannumbodhu shock adikkudhu,electricity,High,Tamil-English,switch touch pannumbodhu shock adikkudhu,electricity
+c380,Oru vaarama street light eriyala,electricity,Medium,Tamil-English,oru vaarama street light eriyala,electricity
+c381,"Meter box open-a irukku, wires veliya theriyudhu",electricity,High,Tamil-English,"meter box open-a irukku, wires veliya theriyudhu",electricity
+c382,Evening time-la low voltage nala fan sariyaa odala,electricity,Medium,Tamil-English,evening time-la low voltage nala fan sariyaa odala,electricity
+c383,Transformer-la smoke-um burning smell-um varudhu,electricity,High,Tamil-English,transformer-la smoke-um burning smell-um varudhu,sanitation
+c384,Pudhu electricity connection-ku apply pannanum,electricity,Low,Tamil-English,pudhu electricity connection-ku apply pannanum,electricity
+c385,Current bill-la wrong amount potrukkaanga,electricity,Low,Tamil-English,current bill-la wrong amount potrukkaanga,electricity
+c386,Electricity meter reading check panni sollunga,electricity,Low,Tamil-English,electricity meter reading check panni sollunga,electricity
+c387,Mazhai varumbodhu pole pakkathula spark varudhu,electricity,High,Tamil-English,mazhai varumbodhu pole pakkathula spark varudhu,sanitation
+c388,Enga street-la adikkadi power cut aagudhu,electricity,Medium,Tamil-English,enga street-la adikkadi power cut aagudhu,electricity
+c389,Veettu wiring check panna technician anuppunga,electricity,Medium,Tamil-English,veettu wiring check panna technician anuppunga,water
+c390,Market pakkathula irukkura street lights ellam off-a irukku,electricity,Medium,Tamil-English,market pakkathula irukkura street lights ellam off-a irukku,sanitation
+c391,Enga street-ku ten days-a garbage vehicle varala,sanitation,Medium,Tamil-English,enga street-ku ten days-a garbage vehicle varala,sanitation
+c392,School munnadi drainage water road-la odudhu,sanitation,High,Tamil-English,school munnadi drainage water road-la odudhu,water
+c393,Bus stand pakkathula open manhole-ku cover illa,sanitation,High,Tamil-English,bus stand pakkathula open manhole-ku cover illa,roads
+c394,"Road side-la sethu pona animal irukku, romba smell varudhu",sanitation,Medium,Tamil-English,"road side-la sethu pona animal irukku, romba smell varudhu",electricity
+c395,Public toilet romba dirty-a irukku,sanitation,Medium,Tamil-English,public toilet romba dirty-a irukku,sanitation
+c396,Drain-la plastic waste block aagi water pogala,sanitation,Medium,Tamil-English,drain-la plastic waste block aagi water pogala,water
+c397,"Empty plot-la water nikkudhu, mosquitoes adhigama irukku",sanitation,Medium,Tamil-English,"empty plot-la water nikkudhu, mosquitoes adhigama irukku",water
+c398,"Enga area garbage-ku yaaro fire vachirukkaanga, smoke varudhu",sanitation,High,Tamil-English,"enga area garbage-ku yaaro fire vachirukkaanga, smoke varudhu",sanitation
+c399,"Public dustbin full-a irukku, garbage road-la kottudhu",sanitation,Medium,Tamil-English,"public dustbin full-a irukku, garbage road-la kottudhu",sanitation
+c400,House-to-house garbage collection timing sollunga,sanitation,Low,Tamil-English,house-to-house garbage collection timing sollunga,sanitation
+c401,Waste segregation collection system start pannunga,sanitation,Low,Tamil-English,waste segregation collection system start pannunga,water
+c402,Park benches-um surrounding area-vum clean pannunga,sanitation,Low,Tamil-English,park benches-um surrounding area-vum clean pannunga,electricity
+c403,Drainage water veettukkulla vandhuduchu,sanitation,High,Tamil-English,drainage water veettukkulla vandhuduchu,water
+c404,Hospital pakkathula garbage pile aagi kidakkudhu,sanitation,High,Tamil-English,hospital pakkathula garbage pile aagi kidakkudhu,sanitation
+c405,Public toilet-la water facility-um regular cleaning-um venum,sanitation,Medium,Tamil-English,public toilet-la water facility-um regular cleaning-um venum,sanitation
+c406,School gate munnadi road-la periya pothole irukku,roads,Medium,Tamil-English,school gate munnadi road-la periya pothole irukku,roads
+c407,"Bridge railing odanjirukku, yaaravathu keezha vizha chance irukku",roads,High,Tamil-English,"bridge railing odanjirukku, yaaravathu keezha vizha chance irukku",roads
+c408,Mazhai-ku appuram road-la neraya cracks-um potholes-um vandhirukku,roads,Medium,Tamil-English,mazhai-ku appuram road-la neraya cracks-um potholes-um vandhirukku,roads
+c409,Main road-la proper road signs install pannunga,roads,Low,Tamil-English,main road-la proper road signs install pannunga,roads
+c410,Junction-la traffic signal work aagala,roads,High,Tamil-English,junction-la traffic signal work aagala,roads
+c411,"Footpath tiles odanjirukku, people thadumaari vizhuraanga",roads,Medium,Tamil-English,"footpath tiles odanjirukku, people thadumaari vizhuraanga",roads
+c412,"Road middle-la open pit irukku, accident aaga chance irukku",roads,High,Tamil-English,"road middle-la open pit irukku, accident aaga chance irukku",roads
+c413,Bus stop-la passengers wait panna shelter venum,roads,Low,Tamil-English,bus stop-la passengers wait panna shelter venum,roads
+c414,"Vehicles romba speed-a pogudhu, speed breaker podunga",roads,Medium,Tamil-English,"vehicles romba speed-a pogudhu, speed breaker podunga",roads
+c415,"Road side railing damage aagiduchu, repair pannunga",roads,Medium,Tamil-English,"road side railing damage aagiduchu, repair pannunga",roads
+c416,Market munnadi footpath-a shop owners occupy pannirukkaanga,roads,Low,Tamil-English,market munnadi footpath-a shop owners occupy pannirukkaanga,roads
+c417,Rain water drain aaga road side-la drainage facility venum,roads,Medium,Tamil-English,rain water drain aaga road side-la drainage facility venum,roads
+c418,Road warning sign board keezha vizhundhu kidakkudhu,roads,Medium,Tamil-English,road warning sign board keezha vizhundhu kidakkudhu,roads
+c419,School pakkathula zebra crossing mark pannunga,roads,Low,Tamil-English,school pakkathula zebra crossing mark pannunga,electricity
+c420,"Night time-la road pothole theriyala, warning sign vainga",roads,High,Tamil-English,"night time-la road pothole theriyala, warning sign vainga",roads

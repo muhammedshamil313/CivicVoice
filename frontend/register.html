@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Create account | CivicVoice</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="auth-page">
+
+    <main class="auth-wrap">
+
+        <a class="brand" href="index.html">
+            <span class="brand-mark">CV</span>
+            <span>
+                CivicVoice
+                <small>Your voice. Your community.</small>
+            </span>
+        </a>
+
+        <section class="auth-card">
+
+            <h1>Create your account</h1>
+
+            <p class="muted">
+                Sign up to report local problems and track your complaints.
+            </p>
+
+            <form id="register-form">
+
+                <label for="name">Full name</label>
+
+                <input id="name"
+                       name="name"
+                       type="text"
+                       autocomplete="name"
+                       placeholder="Enter your full name"
+                       required>
+
+                <label for="email">Email address</label>
+
+                <input id="email"
+                       name="email"
+                       type="email"
+                       autocomplete="email"
+                       placeholder="Enter your email address"
+                       required>
+
+                <label for="password">Password</label>
+
+                <div class="password-wrapper">
+
+                    <input id="password"
+                           name="password"
+                           type="password"
+                           autocomplete="new-password"
+                           minlength="8"
+                           placeholder="Create a password"
+                           required>
+
+                    <button type="button"
+                            class="toggle-password"
+                            aria-label="Show password"
+                            aria-pressed="false"
+                            onclick="togglePassword('password', this)">
+
+                        <svg viewBox="0 0 24 24"
+                             fill="none"
+                             stroke="currentColor"
+                             stroke-width="2"
+                             stroke-linecap="round"
+                             stroke-linejoin="round">
+
+                            <path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7"/>
+                            <circle cx="12" cy="12" r="3"/>
+
+                        </svg>
+
+                    </button>
+
+                </div>
+
+                <p class="small muted">
+                    Use at least 8 characters.
+                </p>
+
+                <label for="confirm-password">
+                    Confirm password
+                </label>
+
+                <div class="password-wrapper">
+
+                    <input id="confirm-password"
+                           name="confirm-password"
+                           type="password"
+                           autocomplete="new-password"
+                           placeholder="Enter your password again"
+                           required>
+
+                    <button type="button"
+                            class="toggle-password"
+                            aria-label="Show password"
+                            aria-pressed="false"
+                            onclick="togglePassword('confirm-password', this)">
+
+                        <svg viewBox="0 0 24 24"
+                             fill="none"
+                             stroke="currentColor"
+                             stroke-width="2"
+                             stroke-linecap="round"
+                             stroke-linejoin="round">
+
+                            <path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7"/>
+                            <circle cx="12" cy="12" r="3"/>
+
+                        </svg>
+
+                    </button>
+
+                </div>
+
+                <p id="register-error"
+                   class="form-error"
+                   role="alert"></p>
+
+                <button class="button primary full"
+                        type="submit">
+                    Create account
+                </button>
+
+            </form>
+
+            <p class="small muted">
+                Already have an account?
+                <a href="login.html">Sign in</a>
+            </p>
+
+        </section>
+
+        <p class="auth-foot">
+            Report local problems. Help improve your community.
+        </p>
+
+    </main>
+
+    <script src="js/app.js"></script>
+
+    <script>
+
+        function togglePassword(inputId, button) {
+
+            const input = document.getElementById(inputId);
+            const icon = button.querySelector('svg');
+
+            const show = input.type === 'password';
+
+            input.type = show ? 'text' : 'password';
+
+            button.setAttribute(
+                'aria-label',
+                show ? 'Hide password' : 'Show password'
+            );
+
+            button.setAttribute(
+                'aria-pressed',
+                String(show)
+            );
+
+            icon.innerHTML = show
+                ? `<path d="M3 3l18 18"/>
+                   <path d="M10.6 10.6a2 2 0 002.8 2.8"/>
+                   <path d="M9.9 5.2A11 11 0 0112 5c6.5 0 10 7 10 7a15 15 0 01-3 3.8"/>
+                   <path d="M6.3 6.3C3.5 8.2 2 12 2 12s3.5 7 10 7a10 10 0 004-.8"/>`
+
+                : `<path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7"/>
+                   <circle cx="12" cy="12" r="3"/>`;
+        }
+
+    </script>
+
+</body>
+</html>
