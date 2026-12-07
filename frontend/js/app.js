@@ -80,7 +80,7 @@
                 <div class="nav-wrap">
 
                     <a class="brand" href="index.html">
-                        <span class="brand-mark">CV</span>
+                        <img class="brand-logo" src="/images/civicvoice-resolved-icon.svg" alt="CivicVoice logo">
                         <span>
                             CivicVoice
                             <small>Your voice. Your community.</small>

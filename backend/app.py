@@ -45,7 +45,8 @@ def frontend_files(filename):
         "submit.html",
         "submissions.html",
         "css/style.css",
-        "js/app.js"
+        "js/app.js",
+        "images/civicvoice-resolved-icon.svg"
     }
 
     if filename not in allowed_files:

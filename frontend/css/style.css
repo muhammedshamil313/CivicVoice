@@ -37,3 +37,14 @@
     width: 21px;
     height: 21px;
 }
+.brand-logo {
+    width: 48px;
+    height: 48px;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+.auth-page .brand-logo {
+    width: 56px;
+    height: 56px;
+}
