@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Department Admin Sign in | CivicVoice</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="icon" type="image/svg+xml"
+          href="/images/civicvoice-resolved-icon.svg">
+</head>
+
+<body class="auth-page">
+
+    <main class="auth-wrap">
+
+        <a class="brand" href="index.html">
+
+            <img class="brand-logo"
+                 src="/images/civicvoice-resolved-icon.svg"
+                 alt="CivicVoice logo">
+
+            <span>
+                CivicVoice
+                <small>Your voice. Your community.</small>
+            </span>
+
+        </a>
+
+        <section class="auth-card">
+
+            <p class="eyebrow">DEPARTMENT SERVICES</p>
+
+            <h1>Administrator sign in</h1>
+
+            <p class="muted">
+                Sign in to manage complaints assigned to your department.
+            </p>
+
+            <form id="admin-login-form">
+
+                <label for="admin-email">Email address</label>
+
+                <input id="admin-email"
+                       type="email"
+                       autocomplete="email"
+                       placeholder="Enter your department email"
+                       required>
+
+                <label for="admin-password">Password</label>
+
+                <div class="password-wrapper">
+
+                    <input id="admin-password"
+                           type="password"
+                           autocomplete="current-password"
+                           placeholder="Enter your password"
+                           required>
+
+                    <button type="button"
+                            class="toggle-password"
+                            aria-label="Show password"
+                            aria-pressed="false"
+                            onclick="togglePassword(this)">
+
+                        <svg viewBox="0 0 24 24"
+                             fill="none"
+                             stroke="currentColor"
+                             stroke-width="2"
+                             stroke-linecap="round"
+                             stroke-linejoin="round">
+
+                            <path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7"/>
+                            <circle cx="12" cy="12" r="3"/>
+
+                        </svg>
+
+                    </button>
+
+                </div>
+
+                <p id="admin-error"
+                   class="form-error"
+                   role="alert"></p>
+
+                <button class="button primary full"
+                        type="submit">
+                    Sign in
+                </button>
+
+            </form>
+
+            <p class="small muted">
+                Not a department administrator?
+                <a href="login.html">Citizen sign in</a>
+            </p>
+
+        </section>
+
+        <p class="auth-foot">
+            Access is restricted to authorized department administrators.
+        </p>
+
+    </main>
+
+    <script src="js/admin-login.js"></script>
+
+    <script>
+        function togglePassword(button) {
+
+            const input = document.getElementById('admin-password');
+            const icon = button.querySelector('svg');
+
+            const show = input.type === 'password';
+
+            input.type = show ? 'text' : 'password';
+
+            button.setAttribute(
+                'aria-label',
+                show ? 'Hide password' : 'Show password'
+            );
+
+            button.setAttribute('aria-pressed', String(show));
+
+            icon.innerHTML = show
+                ? `<path d="M3 3l18 18"/>
+                   <path d="M10.6 10.6a2 2 0 002.8 2.8"/>
+                   <path d="M9.9 5.2A11 11 0 0112 5c6.5 0 10 7 10 7a15 15 0 01-3 3.8"/>
+                   <path d="M6.3 6.3C3.5 8.2 2 12 2 12s3.5 7 10 7a10 10 0 004-.8"/>`
+                : `<path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7"/>
+                   <circle cx="12" cy="12" r="3"/>`;
+        }
+    </script>
+
+</body>
+</html>

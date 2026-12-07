@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Department Dashboard | CivicVoice</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="icon" type="image/svg+xml"
+          href="/images/civicvoice-resolved-icon.svg">
+</head>
+
+<body>
+
+    <header class="site-header">
+
+        <div class="nav-wrap">
+
+            <a class="brand" href="admin.html">
+
+                <img class="brand-logo"
+                     src="/images/civicvoice-resolved-icon.svg"
+                     alt="CivicVoice logo">
+
+                <span>
+                    CivicVoice
+                    <small>Department Administration</small>
+                </span>
+
+            </a>
+
+            <div class="nav-end">
+
+                <button class="logout"
+                        id="admin-logout"
+                        type="button">
+                    Sign out
+                </button>
+
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <main class="container">
+
+        <section class="page-heading">
+
+            <p class="eyebrow">DEPARTMENT SERVICES</p>
+
+            <h1>Department Dashboard</h1>
+
+            <p class="muted">
+                View, manage and resolve complaints assigned
+                to your department.
+            </p>
+
+        </section>
+
+
+        <!-- DASHBOARD STATISTICS -->
+
+        <section class="admin-stats">
+
+            <div class="stat-card">
+                <p>Total complaints</p>
+                <h2 id="total-count">0</h2>
+            </div>
+
+            <div class="stat-card">
+                <p>Received</p>
+                <h2 id="received-count">0</h2>
+            </div>
+
+            <div class="stat-card">
+                <p>In progress / In review</p>
+                <h2 id="progress-count">0</h2>
+            </div>
+
+            <div class="stat-card">
+                <p>Resolved</p>
+                <h2 id="resolved-count">0</h2>
+            </div>
+
+        </section>
+
+
+        <!-- COMPLAINT FILTERS -->
+
+        <section class="admin-filters">
+
+            <div>
+
+                <label for="search-reports">
+                    Search complaints
+                </label>
+
+                <input id="search-reports"
+                       type="search"
+                       placeholder="Search by reference, name or location">
+
+            </div>
+
+            <div>
+
+                <label for="filter-category">
+                    Your department
+                </label>
+
+                <select id="filter-category" disabled>
+                    <option>Loading department...</option>
+                </select>
+
+            </div>
+
+            <div>
+
+                <label for="filter-priority">
+                    Priority
+                </label>
+
+                <select id="filter-priority">
+
+                    <option value="">All priorities</option>
+                    <option value="Critical">Critical</option>
+                    <option value="High">High</option>
+                    <option value="Medium">Medium</option>
+                    <option value="Low">Low</option>
+
+                </select>
+
+            </div>
+
+            <div>
+
+                <label for="filter-status">
+                    Complaint status
+                </label>
+
+                <select id="filter-status">
+
+                    <option value="">All statuses</option>
+                    <option value="Received">Received</option>
+                    <option value="In review">In review</option>
+                    <option value="In progress">In progress</option>
+                    <option value="Resolved">Resolved</option>
+
+                </select>
+
+            </div>
+
+        </section>
+
+
+        <!-- COMPLAINT LIST -->
+
+        <section>
+
+            <div class="report-top">
+
+                <h2>Department complaints</h2>
+
+                <button id="refresh-reports"
+                        class="button primary"
+                        type="button">
+                    Refresh complaints
+                </button>
+
+            </div>
+
+            <p id="admin-message"
+               role="status"
+               aria-live="polite">
+            </p>
+
+            <div id="admin-reports-list"
+                 class="reports-list">
+
+                <p>Loading complaints...</p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <footer class="site-footer">
+
+        <div class="footer-inner">
+
+            <span>© 2026 CivicVoice</span>
+
+            <span>Department Administration</span>
+
+        </div>
+
+    </footer>
+
+    <script src="js/admin.js"></script>
+
+</body>
+</html>
