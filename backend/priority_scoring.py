@@ -45,6 +45,7 @@ def calculate_priority(signals):
 
     # Determine priority
     if signals.get("safety_danger", False):
+        score = max(score, 80)
         priority = "Critical"
         emergency_flag = True
 
