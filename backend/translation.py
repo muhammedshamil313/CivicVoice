@@ -151,7 +151,7 @@ Complaint:
 
             print(
                 f"Translation model {model_name}: "
-                f"HTTP {error.code} {detail}"
+                f"HTTP {error.code} key_length={len(api_key)} {detail}"
             )
 
             if error.code in (400, 401, 403):
