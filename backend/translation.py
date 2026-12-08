@@ -144,9 +144,14 @@ Complaint:
 
         except urllib.error.HTTPError as error:
 
+            try:
+                detail = error.read().decode("utf-8")[:400]
+            except Exception:
+                detail = ""
+
             print(
                 f"Translation model {model_name}: "
-                f"HTTP {error.code}"
+                f"HTTP {error.code} {detail}"
             )
 
             if error.code in (400, 401, 403):
