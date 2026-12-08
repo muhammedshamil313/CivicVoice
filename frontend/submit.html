@@ -1,75 +1,229 @@
+
 <!doctype html>
 <html lang="en">
-    <head>
-        <meta charset="utf-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1">
-        <title>Report an issue | CivicVoice</title>
-        <link rel="stylesheet" href="css/style.css">
-        <link rel="icon" type="image/svg+xml" href="/images/civicvoice-resolved-icon.svg">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Report an issue | CivicVoice</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="icon" type="image/svg+xml"
+        href="/images/civicvoice-resolved-icon.svg">
 </head>
-    <body>
-        <div id="site-header"></div>
-        <main class="container narrow">
-            <div class="page-heading">
-                <a class="back-link" href="index.html">← Back to home</a>
-                <p class="eyebrow">LET’S MAKE IT BETTER</p>
-                <h1>Report a neighborhood issue</h1>
-                <p class="muted">Share a few details. Fields marked 
-                    <span aria-label="required">*</span> are required.</p>
+
+<body>
+
+    <div id="site-header"></div>
+
+    <main class="container narrow">
+
+        <!-- Page Heading -->
+        <div class="page-heading">
+
+            <a class="back-link" href="index.html">
+                ← Back to home
+            </a>
+
+            <p class="eyebrow">LET’S MAKE IT BETTER</p>
+
+            <h1>Report a neighborhood issue</h1>
+
+            <p class="muted">
+                Share a few details. Fields marked
+                <span aria-label="required">*</span>
+                are required.
+            </p>
+
+        </div>
+
+        <!-- Important Information -->
+        <div class="demo-note">
+
+            <strong>Before you submit</strong>
+
+            <br>
+
+            CivicVoice is an academic prototype.
+            Reports are stored in a database and routed to
+            simulated department dashboards.
+
+            This platform does not send complaints to
+            government authorities.
+
+            <br><br>
+
+            Non-English complaints are processed using an
+            external AI translation service. Please use
+            sample complaints and avoid submitting sensitive
+            personal information.
+
+        </div>
+
+        <!-- Complaint Form -->
+        <form id="complaint-form" class="form-card">
+
+            <div class="form-grid">
+
+                <!-- Complaint Title -->
+                <div class="field full-field">
+
+                    <label for="title">
+                        What is the issue? <span>*</span>
+                    </label>
+
+                    <input
+                        id="title"
+                        name="title"
+                        required
+                        maxlength="90"
+                        placeholder="e.g. Street light is not working">
+
+                    <small>
+                        A short title helps you recognize
+                        your report.
+                    </small>
+
+                </div>
+
+                <!-- Optional Department -->
+                <div class="field">
+
+                    <label for="category">
+                        Department (Optional)
+                    </label>
+
+                    <select id="category" name="category">
+
+                        <option value="">
+                            Select a category
+                        </option>
+
+                        <option>Water supply</option>
+                        <option>Electricity</option>
+                        <option>Roads and pavements</option>
+                        <option>Waste and cleanliness</option>
+                        <option>Public safety</option>
+                        <option>Other</option>
+
+                    </select>
+
+                </div>
+
+                <!-- Language Selection -->
+                <div class="field">
+
+                    <label for="language">
+                        Language used <span>*</span>
+                    </label>
+
+                    <select
+                        id="language"
+                        name="language"
+                        required>
+
+                        <option value="english">
+                            English
+                        </option>
+
+                        <option value="malayalam">
+                            Malayalam
+                        </option>
+
+                        <option value="tamil">
+                            Tamil
+                        </option>
+
+                    </select>
+
+                    <small>
+                        Select your primary language.
+                        Native, Romanized and mixed-language
+                        descriptions are supported.
+                    </small>
+
+                </div>
+
+                <!-- Complaint Location -->
+                <div class="field full-field">
+
+                    <label for="location">
+                        Where is it? <span>*</span>
+                    </label>
+
+                    <input
+                        id="location"
+                        name="location"
+                        required
+                        maxlength="120"
+                        placeholder="Street, landmark, neighborhood">
+
+                    <small>
+                        Please do not include private or
+                        sensitive information.
+                    </small>
+
+                </div>
+
+                <!-- Complaint Description -->
+                <div class="field full-field">
+
+                    <label for="description">
+                        Describe the issue <span>*</span>
+                    </label>
+
+                    <textarea
+                        id="description"
+                        name="description"
+                        required
+                        rows="5"
+                        maxlength="1000"
+                        placeholder="Describe the issue in your preferred language.">
+                    </textarea>
+
+                    <small>
+                        Up to 1,000 characters. Include
+                        relevant details such as duration,
+                        safety concerns and affected people.
+                    </small>
+
+                </div>
+
             </div>
-            <div class="demo-note">
-                <strong>Before you submit</strong>
-                <br>Your report is saved in this browser and does not reach local authorities.
+
+            <!-- Form Actions -->
+            <div class="form-actions">
+
+                <a class="button secondary" href="index.html">
+                    Cancel
+                </a>
+
+                <button class="button primary" type="submit">
+
+                    Submit report
+                    <span aria-hidden="true">→</span>
+
+                </button>
+
             </div>
-                <form id="complaint-form" class="form-card">
-                    <div class="form-grid">
-                        <div class="field full-field">
-                            <label for="title">What is the issue? <span>*</span></label>
-                            <input id="title" name="title" required maxlength="90" placeholder="e.g. Street light is not working">
-                            <small>A short title helps you recognize your report.</small>
-                        </div>
-                        <div class="field">
-                            <label for="category">Department (Optional)</label>
-                            <select id="category" name="category">
-                                <option value="">Select a category</option>
-                                <option>Water supply</option>
-                                <option>Electricity</option>
-                                <option>Roads and pavements</option>
-                                <option>Waste and cleanliness</option>
-                                <option>Public safety</option>
-                                <option>Other</option>
-                            </select>
-                        </div>
-                        <div class="field">
-                            <label for="language">Language used <span>*</span></label>
-                            <select id="language" name="language" required>
-                                <option>English</option>
-                                <option>Hindi</option>
-                                <option>Malayalam</option>
-                                <option>Other</option>
-                            </select>
-                        </div>
-                        <div class="field full-field">
-                            <label for="location">Where is it? <span>*</span></label>
-                            <input id="location" name="location" required maxlength="120" placeholder="Street, landmark, neighborhood">
-                            <small>Please do not include private or sensitive information.</small>
-                        </div>
-                        <div class="field full-field">
-                            <label for="description">Describe the issue <span>*</span></label>
-                            <textarea id="description" name="description" required rows="5" maxlength="1000" placeholder="What happened, and when did you notice it?"></textarea>
-                            <small>Up to 1,000 characters. Please keep your description respectful.</small>
-                        </div>
-                    </div>
-                    <div class="form-actions">
-                        <a class="button secondary" href="index.html">Cancel</a>
-                        <button class="button primary" type="submit">Submit report 
-                            <span aria-hidden="true">→</span>
-                        </button>
-                    </div>
-                </form>
-                <p class="privacy-line">Your complaint is stored on this device.</p>
-        </main>
-        <div id="site-footer"></div>
-        <script src="js/app.js"></script>
-    </body>
+
+        </form>
+
+        <!-- Privacy Information -->
+        <p class="privacy-line">
+            Reports are stored in the CivicVoice database.
+            AI is used for translation, department classification
+            and priority assessment. Automated results may
+            contain errors.
+        </p>
+
+    </main>
+
+    <div id="site-footer"></div>
+
+    <script src="js/app.js"></script>
+
+</body>
+
 </html>
